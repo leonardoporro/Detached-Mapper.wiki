@@ -1,4 +1,5 @@
 Primitive types are data types that either don't have members or indexers or shouldn't be mapped.
+
 Usual Clr types marked as primitives are the flat ones found in database fields: string, bool, int, etc. but there is no restriction about what can be considered a primitive. 
 
 
