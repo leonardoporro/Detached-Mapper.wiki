@@ -6,7 +6,7 @@ Usual Clr types marked as primitives are the flat ones found in database fields:
 The mapper will copy or convert primitives, but won't try to enumerate items or members to recursively continue the mapping, as it does with other type kinds. They could be considered "leafs" in the entity tree.
 
 
-**Check the source code for:**
+**In the source code:**
 * [list of built-in primitives](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34) 
 * [samples of primitive mappings](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Primitive/PrimitiveTests.cs)
 
