@@ -2,7 +2,7 @@ Welcome to the Detached-Mapper wiki!
 
 - Getting Started
 - Types
-- - Kinds
+- - Categories
 - - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Primitives)
 - - - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Complex)
 - - - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Collection)
