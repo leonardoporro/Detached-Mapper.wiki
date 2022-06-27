@@ -16,5 +16,5 @@ The graph is traversed depth-first, and the parent types are kept in a stack and
 * [Entities]()
 
 **In the source code:** 
-* [Samples of complex mapping] (https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Complex/ComplexTests.cs)
-* [Samples of dictionary mapping] (https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Dictionary/DictionaryTests.cs)
+* [Samples of complex mapping](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Complex/ComplexTests.cs)
+* [Samples of dictionary mapping](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Dictionary/DictionaryTests.cs)
