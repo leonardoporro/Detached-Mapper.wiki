@@ -3,9 +3,9 @@ Welcome to the Detached-Mapper wiki!
 - Getting Started
 - Types
 - - Categories
-- - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Primitives)
-- - - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Complex)
-- - - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Collection)
+- - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
+- - - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Complex)
+- - - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collection)
 - - Nullable
 - - Anonymous
 - - Abstract
