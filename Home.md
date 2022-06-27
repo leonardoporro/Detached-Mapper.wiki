@@ -1,14 +1,15 @@
 Welcome to the Detached-Mapper wiki!
 
 - Getting Started
-- Type Kinds
-- - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Primitives)
-- - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Complex)
-- - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Collection)
-- Nullable Types
-- Anonymous Types
-- Abstract Types
-- Inheritance
+- Types
+- - Type Kinds
+- - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Primitives)
+- - - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Complex)
+- - - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Kinds:-Collection)
+- - Nullable Types
+- - Anonymous Types
+- - Abstract Types
+- - Inherited
 - Cycles
 - Dynamic Types (e.g. Dictionaries)
 - Entities
