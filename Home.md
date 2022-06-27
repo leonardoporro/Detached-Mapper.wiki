@@ -2,9 +2,9 @@ Welcome to the Detached-Mapper wiki!
 
 - Getting Started
 - Type Kinds
--- Primitives
--- Complex
--- Collections
+- - Primitives
+- - Complex
+- - Collections
 - Nullable Types
 - Anonymous Types
 - Abstract Types
