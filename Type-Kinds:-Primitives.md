@@ -8,8 +8,6 @@ Any type that is not specifically marked as a primitive, is handled as other typ
 **See also:**
 * [Mapping options]()
 
-Clr types marked as primitives are the flat ones usually found in database fields: string, bool, int, etc. but there is no restriction about what can be considered a primitive. 
-
 **In the source code:**
 * [List of built-in primitives](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34) 
 * [Samples of primitive mapping](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Primitive/PrimitiveTests.cs)
