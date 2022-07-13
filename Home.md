@@ -10,14 +10,17 @@ Welcome to the Detached-Mapper wiki!
 - - Anonymous
 - - Abstract
 - - Inherited
-- Cycles
-- Dynamic Types (e.g. Dictionaries)
+- - Dynamic
+- - Patch
 - Entities
-- Entity Collection
-- Asociations: Compositions & Aggregations
-- Parents
-- Patch Types (IPatch)
-- Configuring Types
-- Custom Factories
-- Custom TypeOptions
-- Map Context
+- - Entity
+- - Collection
+- - Compositions & Aggregations
+- - Parents & Cycles
+- Configuration
+- - Configuring Types
+- - Mapper Options
+- Customization
+- - Custom Factories
+- - Custom TypeOptions
+- - Custom Map Context
