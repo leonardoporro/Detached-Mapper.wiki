@@ -1,7 +1,7 @@
 #### Getting Started
 
 ###### Install Nu-Get package
-```shell
+```ps
 Install-Package Detached.Mappers.EntityFramework -Version latest
 ```
 ###### Create your regular DbContext
