@@ -4,7 +4,7 @@
 ```shell
 dotnet add package Detached.Mappers.EntityFramework
 ```
-OR
+- OR -
 
 ```shell
 Install-Package Detached.Mappers.EntityFramework
@@ -31,7 +31,9 @@ public void ConfigureServices(IServiceCollection services)
     });
 } 
 ```
-OR
+
+- OR -
+
 Override OnConfiguring in the DbContext itself:
 
 ```cs
@@ -40,6 +42,4 @@ protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
      optionsBuilder.UseDetached(mapperOptions => { });
 }
 ```
-(don't do both at the same time) 
-
 
