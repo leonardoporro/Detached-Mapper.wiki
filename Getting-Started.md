@@ -1,8 +1,8 @@
 #### Getting Started
 
 ###### Install Nu-Get package
-```cs
-Install-Package Detached.Mappers.EntityFramework -Version 6.0.2
+```bash
+Install-Package Detached.Mappers.EntityFramework -Version latest
 ```
 ###### Create your regular DbContext
 ```cs
