@@ -4,7 +4,7 @@
 ```shell
 dotnet add package Detached.Mappers.EntityFramework
 ```
-- OR -
+-OR-
 
 ```shell
 Install-Package Detached.Mappers.EntityFramework
