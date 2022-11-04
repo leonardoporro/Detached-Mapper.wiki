@@ -15,7 +15,7 @@ public class TestDbContext : DbContext
     ...
 }
 ```
-### Registering and Configuring
+### Register and Configure
 The library requires the registration of some internal services in the DbContext. 
 On ASP.NET, this is usually configured in the DI container at the beggining (Startup.cs).
 
