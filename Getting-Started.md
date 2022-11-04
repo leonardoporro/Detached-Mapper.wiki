@@ -13,7 +13,7 @@ Or use an existing one, no changes to the DbContext class are needed.
 ```cs
 public class TestDbContext : DbContext
 {
-    ...
+    public DbSet<User> Users { get; set; }
 }
 ```
 ### Register and Configure
