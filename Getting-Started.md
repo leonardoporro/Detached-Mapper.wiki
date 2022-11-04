@@ -32,7 +32,7 @@ public void ConfigureServices(IServiceCollection services)
 } 
 ```
 
-- OR -
+-OR-
 
 Override OnConfiguring in the DbContext itself:
 
