@@ -1,9 +1,6 @@
 ## Install Nu-Get package
 ```shell
 dotnet add package Detached.Mappers.EntityFramework
-```
-##### OR
-
 ```shell
 Install-Package Detached.Mappers.EntityFramework
 ```
