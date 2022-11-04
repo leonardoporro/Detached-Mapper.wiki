@@ -1,9 +1,15 @@
 #### Getting Started
 
 ###### Install Nu-Get package
-```ps
-Install-Package Detached.Mappers.EntityFramework -Version latest
+```shell
+dotnet add package Detached.Mappers.EntityFramework
 ```
+OR
+
+```shell
+Install-Package Detached.Mappers.EntityFramework
+```
+
 ###### Create your regular DbContext
 ```cs
 public class TestDbContext : DbContext
