@@ -9,6 +9,7 @@ Install-Package Detached.Mappers.EntityFramework
 ```
 
 ### Create your regular DbContext
+Or use an existing one, no changes to the DbContext class are needed.
 ```cs
 public class TestDbContext : DbContext
 {
