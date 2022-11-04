@@ -35,9 +35,12 @@ public void ConfigureServices(IServiceCollection services)
 Override OnConfiguring in the DbContext itself:
 
 ```cs
-protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+public class TestDbContext : DbContext
 {
-     optionsBuilder.UseDetached(mapperOptions => { });
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+    {
+         optionsBuilder.UseDetached(mapperOptions => { });
+    }
 }
 ```
 
