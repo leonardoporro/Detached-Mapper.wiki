@@ -41,7 +41,7 @@ public class MyService
 
    public async Task Execute()
    {
-       await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
+       User mapped = await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
        await _dbContext.SaveChangesAsync();
    }
 }
