@@ -1,6 +1,8 @@
 Welcome to the Detached-Mapper wiki!
 
-- Getting Started
+- [Getting Started](https://github.com/leonardoporro/Detached-Mapper/wiki/Getting-Started)
+
+
 - Types
 - - Categories
 - - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
