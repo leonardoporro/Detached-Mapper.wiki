@@ -41,7 +41,16 @@ public class MyService
 
    public async Task Execute()
    {
-       User mapped = await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
+       User user1 = await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
+
+       User user2 = await dbContext.Map<User>(new User { Id = 1, Name = "this User was mapped from an Entity" });
+		
+       User user3 = await dbContext.Map<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
+		
+       User user4 = await dbContext.Map<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
+		
+       User user5 = await dbContext.Map<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" } });
+
        await _dbContext.SaveChangesAsync();
    }
 }
