@@ -1,21 +1,12 @@
 Welcome to the Detached-Mapper wiki!
 
 - [Getting Started](https://github.com/leonardoporro/Detached-Mapper/wiki/Getting-Started)
-
-
-
-
-
-
-
-
-
+- [Mapping Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Entities)
 
 
 - Types
 - - Categories
-- - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
-- - - [Complex](https://github.com/leonardoporro/Detached-Mapper/wiki/Complex)
+- - - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives) 
 - - - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collection)
 - - Nullable
 - - Anonymous
