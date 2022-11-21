@@ -48,4 +48,5 @@ public class MyService
 
 ```
 ## See also:
-- Getting started on [fiddle]()!
+- [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C)!
+- [Mapping Entities] () 
