@@ -1,9 +1,20 @@
 
-- **Primitive type**: A simple, plain type with no members, for example: string, int. Usually a database field.
+- **Primitive type**: A simple, plain type with no members or elements, for example: string, int. 
+
 - **Complex type**: A type that has a set of members. 
+
 - **Collection**: A list of elements of any type.
+
 - **Entity**: A complex type that has a set of members. Member types can be primitives, or other entities.
+
 - **Relationship**: The reference between two entities.
+
+-- **Composition**: A relationship where an entity depends on other one to have business meaning. 
+for example: Invoice and InvoiceRow (or InvoiceDetail).
+
+-- **Association**: A relationship where both entities have business meaning independently, for example: Invoice and InvoiceType.
+
+- **Aggregation**: A graph of a root entity with all it's associations and compositions.
 
 
 
