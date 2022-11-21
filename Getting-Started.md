@@ -58,4 +58,4 @@ public class MyService
 ```
 ## See also:
 - [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C)
-- [Mapping Entities]() 
+- [Next > Mapping Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Entities) 
