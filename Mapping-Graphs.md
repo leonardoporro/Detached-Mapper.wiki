@@ -8,6 +8,8 @@ Before going deeper in library's behavior, here it is a list of really important
 
 - **Entity**: A complex type that has a set of members and a key. Member types can be primitives, or other entities.
 
+- **Key**: One or more members that uniquely identifies an instance of an entity.
+
 - **Relationship**: The reference between two entities. The type of a member of an entity is another entity.
 
 - - **Composition**: A relationship where an entity depends on other one to have business meaning. 
