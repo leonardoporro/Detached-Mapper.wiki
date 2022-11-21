@@ -49,4 +49,4 @@ public class MyService
 ```
 ## See also:
 - [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C)
-- [Mapping Entities] () 
+- [Mapping Entities]() 
