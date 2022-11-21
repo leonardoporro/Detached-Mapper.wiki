@@ -9,10 +9,10 @@
 
 - **Relationship**: The reference between two entities.
 
--- **Composition**: A relationship where an entity depends on other one to have business meaning. 
+- - **Composition**: A relationship where an entity depends on other one to have business meaning. 
 for example: Invoice and InvoiceRow (or InvoiceDetail).
 
--- **Association**: A relationship where both entities have business meaning independently, for example: Invoice and InvoiceType.
+- - **Association**: A relationship where both entities have business meaning independently, for example: Invoice and InvoiceType.
 
 - **Aggregation**: A graph of a root entity with all it's associations and compositions.
 
