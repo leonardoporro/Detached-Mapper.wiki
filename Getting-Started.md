@@ -21,7 +21,7 @@ public void ConfigureServices(IServiceCollection services)
     services.AddDbContext<MainDbContext>(cfg =>
     {
         ...
-        cfg.UseDetached(mapperOptions => { });
+        cfg.UseMapping();
     });
 } 
 ```
