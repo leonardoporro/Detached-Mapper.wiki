@@ -1,9 +1,9 @@
 
--**Primitive type**: A simple, plain type with no members, for example: string, int. Usually a database field.
--**Complex type**: A type that has a set of members. 
--**Collection**: A list of elements of any type.
--**Entity**: A complex type that has a set of members. Member types can be primitives, or other entities.
--**Relationship**: The reference between two entities.
+- **Primitive type**: A simple, plain type with no members, for example: string, int. Usually a database field.
+- **Complex type**: A type that has a set of members. 
+- **Collection**: A list of elements of any type.
+- **Entity**: A complex type that has a set of members. Member types can be primitives, or other entities.
+- **Relationship**: The reference between two entities.
 
 
 
