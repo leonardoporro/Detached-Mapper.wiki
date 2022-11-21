@@ -11,16 +11,12 @@ Before going deeper in library's behavior, here it is a list of really important
 - **Relationship**: The reference between two entities. The type of a member of an entity is another entity.
 
 - - **Composition**: A relationship where an entity depends on other one to have business meaning. 
-for example: Invoice and InvoiceRow (or InvoiceDetail).
-
+for example: Invoice and InvoiceRow (or InvoiceDetail). 
 Modifying or deleting an entity will modify or delete all the compositions.
-
 It's also called Strong relationship.
 
 - - **Association**: A relationship where both entities have business meaning independently, for example: Invoice and InvoiceType.
-
 Modifying or deleting an entity won't modify or delete the associations.
-
 It's also called weak relationship.
 
 - **Aggregation**: A graph of a root entity with recursive compositions and 1 level associations.
