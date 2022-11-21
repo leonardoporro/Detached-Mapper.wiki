@@ -1,6 +1,6 @@
 Before going deeper in library's behavior, here it is a list of really important terms:
 
-- **Primitive type**: A simple, plain type with no members or elements, for example: string, int. 
+- **Primitive type**: A simple, plain type with no members or elements, for example: `string, int`. 
 
 - **Complex type**: A type that has a set of members. 
 
