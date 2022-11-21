@@ -43,13 +43,13 @@ public class MyService
    {
        User user1 = await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
 
-       User user2 = await dbContext.MapAsync<User>(new User { Id = 1, Name = "this User was mapped from an Entity" });
+       User user2 = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "this User was mapped from an Entity" });
 		
-       User user3 = await dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
+       User user3 = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
 		
-       User user4 = await dbContext.MapAsync<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
+       User user4 = await _dbContext.MapAsync<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
 		
-       User user5 = await dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" } });
+       User user5 = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" });
 
        await _dbContext.SaveChangesAsync();
    }
