@@ -57,5 +57,5 @@ public class MyService
 
 ```
 ## See also:
-- [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C){:target="_blank" rel="noopener"}
+- [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C)
 - [Mapping Entities]() 
