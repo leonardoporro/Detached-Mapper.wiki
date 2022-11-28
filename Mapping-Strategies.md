@@ -1,7 +1,7 @@
 This library handles different mapping scenarios according to .NET Types and custom mapping configuration.
 The result is a set of strategies that define how an object is mapped.
 
-### Primitive: 
+### Primitive
 A simple, plain type with no members or elements, usually mapped to a single field of a database, eg.: `string, int, bool`.
 
 The mapper copies _primitives_ as-is without trying to recursively iterate members or items. Target values are overwritten.
@@ -24,7 +24,7 @@ optionsBuilder.UseMapping(cfg =>
 });
 ```
 
-### Complex: 
+### Complex
 A type that has a set of members of any type. eg.: any custom class, like `User { Name, DateOfBirth }`.
 
 The mapper recursively iterates on each member and applies the needed mapping strategy. Target values are merged, if possible.
@@ -34,13 +34,13 @@ By default, any type that is not configured to use another strategy will be hand
  
 
 
-### Collection:
+### Collection
 An array of elements of any type.
 
-### Entity:
+### Entity
 A complex type that has a set of members and a key. Member types can be primitives, or other entities.
 
-#### Key: 
+#### Key
 One or more members whose values uniquely identifies an instance of an entity.
 
 
