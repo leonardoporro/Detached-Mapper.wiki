@@ -3,7 +3,7 @@ When a type is marked as primitive, mapper won't try to instantiate or recursive
 Any type can be marked as primitive, for example, in the mapping context, `string` is a primitive, even when it is an array of chars.
 
 **Next:**
-[Entities]()
+* [Entities]()
 
 **See also:**
 * [Mapping options]() 
