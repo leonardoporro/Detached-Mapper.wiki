@@ -1,9 +1,6 @@
-Primitive type kinds are those that don't have members or indexers concerning the Mapper. 
-The Mapper assigns or converts primitives as needed but won't try to recursively map members or collection items.
-
-_e.g.: String is by default handled as a primitive, so it might be assigned to other string, or converted to int, but always as a whole value. String properties, such as "Length" are not recursively mapped, as it is done in non primitive types._
-
-Any type that is not specifically marked as a primitive, is handled as other type, and this can lead to mapping errors. If String wasn't handled as primitive, the mapper would try to instantiate it and copy all the members, causing a runtime error. That can be solved by setting the problematic type as a primitive.
+Primitives are plain types, with no members or items, usually mapped to a single field of a database, for example `int, string`.
+When a type is marked as primitive, mapper won't try to instantiate or recursively iterate members or items, it will copy the value as-is.
+Any type can be marked as primitive, for example, in the mapping context, `string` is a primitive, even when it is an array of chars.
 
 **See also:**
 * [Mapping options]()
