@@ -7,10 +7,9 @@ Any type can be marked as primitive, for example, in the mapping context, `strin
 ## Custom primitives
 
 **See also:**
-
 * [Mapping options]() 
 * [List of built-in primitives](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34) 
 * [Sample of primitive mapping](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Primitive/PrimitiveTests.cs)
-
+**Next:**
 * [Entities]()
 
