@@ -3,6 +3,7 @@ The result is a set of strategies that define how an object is mapped.
 
 ### Primitive: 
 A simple, plain type with no members or elements, usually mapped to a single field of a database. Eg.: `string, int, bool`.
+
 The mapper copies primitives as-is without trying to recursively iterate members or items.
 
 The list of built-in primitives can be found [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34).
