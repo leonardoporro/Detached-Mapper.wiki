@@ -17,32 +17,30 @@ User user = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name
 ```
 
 ##### Mapping from a DTO
-
+Usually, entities are too complex or contain sensitive data and cannot be exposed as method inputs, so DTOs are the recommended way.
+Also, the goal of the library is to create as many DTOs as needed without worrying about mapping them.
+Some APIs, especially GraphQL ones have one input DTO per operation: `SaveUser(SaveUserInput input);`
+  
 ```csharp
 User user = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "user name" });
 ```
 
 ##### Mapping from an anonymous type
-
 ```csharp
 User user = await _dbContext.MapAsync<User>(new { Id = 3, Name = "user name" });
 ```
 
 ##### Mapping from a dictionary
-
 ```csharp
 User user = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "user name" });
 ```
-
 #####
 
 
 ##### Mapping from Json
-
 ```csharp
 
 ```
-
 #####
 
 ### Define a Graph subset
