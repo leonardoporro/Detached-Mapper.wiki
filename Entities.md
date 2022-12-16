@@ -4,6 +4,7 @@ An attribute of an entity, often represented as a C# property, gives us informat
 
 The key is a property (or many) whose value allows to identify the entity instance from other instances of the same type.
 
+#### Using attributes:
 ```csharp
 [Entity] 
 public class Invoice
@@ -13,6 +14,7 @@ public class Invoice
 }
 ```
 
+#### Using fluent:
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
 {
