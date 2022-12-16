@@ -4,8 +4,12 @@ The type of the data to be mapped can be the same entity, any other class or ano
 
 Entity graph consists of the main entity to be updated along a subset of its related entities.
 
-##### Mapping from the same entity
+Same way as in [GraphDiff](https://github.com/zzzprojects/GraphDiff), when a mapping is performed, an entity graph is loaded, then input data is mapped on it and the right states are set. Return value is the root entity of the loaded graph, ready to be saved by the next call to DbContext.SaveChanges.
 
+You may think this library as a combination of GraphDiff and a very basic [AutoMapper](https://automapper.org/).
+
+##### Mapping from the same entity
+The same entity type can be used as input data for mapping.
 ```csharp
 User user = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name" });
 ```
@@ -13,19 +17,19 @@ User user = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name
 ##### Mapping from a DTO
 
 ```csharp
-User user = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
+User user = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "user name" });
 ```
 
 ##### Mapping from an anonymous type
 
 ```csharp
-User user = await _dbContext.MapAsync<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
+User user = await _dbContext.MapAsync<User>(new { Id = 3, Name = "user name" });
 ```
 
 ##### Mapping from a dictionary
 
 ```csharp
-User user = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" });
+User user = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "user name" });
 ```
 
 #####
