@@ -4,6 +4,6 @@ Entity graph consists of the main entity to be updated along a subset of its rel
 
 ##### Mapping from the same entity
 
-´´´csharp
+```csharp
 User user2 = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name" });
-´´´
+```
