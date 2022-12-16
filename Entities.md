@@ -1,4 +1,3 @@
-## Entity
 Entities are real-world things or concepts which are distinguishable from other things in the real world, usually modeled as C# classes.
 
 An attribute of an entity, often represented as a C# property, gives us information about the characteristic features of the entity.
