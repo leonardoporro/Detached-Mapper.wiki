@@ -11,6 +11,7 @@ class Invoice
 {
    public DateTime DateTime { get; set; }
 
+   [Composition]
    public List<InvoiceRow> Rows { get; set; }
 }
 
