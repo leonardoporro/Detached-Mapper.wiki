@@ -1,18 +1,21 @@
-## Primitive types
+A simple, plain type with no members or elements, usually mapped to a single field of a database, eg.: `string, int, bool`.
 
-Primitives are plain types, with no members or items, usually mapped to a single field of a database, for example `int, string`.
-When a type is marked as primitive, mapper won't try to instantiate or recursively iterate members or items, it will copy the value as-is.
-Any type can be marked as primitive, for example, in the mapping context, `string` is a primitive, even when it is an array of chars.
+The mapper copies _primitives_ as-is without trying to recursively iterate members or items. Target values are overwritten.
 
-Check the list of default primitives [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34).
+The list of built-in primitives can be found [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34).
 
-## Mapping primitives
+Notice that any type can be configured as a primitive, even if it has members or items. eg.: `string` is an array of `char`, but for mapping purposes, we don't want to map it char by char but just copy the entire string value.
 
+There are other custom or 3rd party types that may need to be treated as primitives, eg.: `System.Data.Spatial.DbGeography`, otherwise errors will occur as those types are not suitable to member by member mapping.
 
-## Custom primitives
-If a type 
- 
+In order to mark a type as _primitive_, add it to the Primitives list when configuring the library: 
 
-**Next:**
-* [Entities]()
-
+```csharp
+optionsBuilder.UseMapping(cfg =>
+{
+    cfg.Default(opts =>
+    {
+        opts.Primitives.Add(typeof(DbGeography));
+     });
+});
+```
