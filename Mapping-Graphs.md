@@ -7,5 +7,35 @@ Entity graph consists of the main entity to be updated along a subset of its rel
 ##### Mapping from the same entity
 
 ```csharp
-User user2 = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name" });
+User user = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "user name" });
 ```
+
+##### Mapping from a DTO
+
+```csharp
+User user = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
+```
+
+##### Mapping from an anonymous type
+
+```csharp
+User user = await _dbContext.MapAsync<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
+```
+
+##### Mapping from a dictionary
+
+```csharp
+User user = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" });
+```
+
+#####
+
+
+##### Mapping from Json
+
+```csharp
+
+```
+
+#####
+
