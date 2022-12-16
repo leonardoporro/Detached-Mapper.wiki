@@ -8,7 +8,7 @@ Same way as in [GraphDiff](https://github.com/zzzprojects/GraphDiff), when a map
 
 You may think this library as a combination of GraphDiff and a very basic [AutoMapper](https://automapper.org/).
 
-### Input data
+### Choose the input data
 
 ##### Mapping from the same entity
 The same entity type can be used as input data for mapping.
@@ -44,4 +44,8 @@ User user = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "
 ```
 
 #####
+
+### Define a Graph subset
+
+###
 
