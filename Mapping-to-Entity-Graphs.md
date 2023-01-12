@@ -1,6 +1,6 @@
 Mapper takes a source [graph]() (i.e: a [DTO]() graph) and copies the values recursively into a target [entity graph](), using the current configuration.
 
-For the EntityFramework extension, source graph is passed as an argument by the user, then Key members are mapped and a query by key is executed to load the target entity graph.
+For the EntityFramework extension, source graph is passed as an argument by the user, then [key members]() are mapped and a query by key is executed to load the target entity graph.
 The query includes [aggregations]() up to the first level, and all [compositions]() recursively.
 
 Then the graph is traversed (depth-first) to map the values. 
