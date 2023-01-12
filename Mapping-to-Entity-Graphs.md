@@ -5,7 +5,7 @@ The query includes [aggregations]() up to the first level, and all [compositions
 
 Then the graph is traversed (depth-first) to map the values. 
 
-[Primitive]() values are copied as-is or with some type conversion (e.g.: string to int). If there is any difference between source and target primitives, the entity state is set to Modified, otherwise, is set to Unchanged.
+[Primitive]() values are copied as-is or with some type conversion (e.g.: string to int). If there is any difference between source and target values, the entity state is set to Modified, otherwise, is set to Unchanged.
 
 In the case of [aggregations]() only the Key members are mapped, and the rest of values are ignored, the entity state is set to Unchanged, because it is supposed that independent entities should exist before the current entity is saved.
 
