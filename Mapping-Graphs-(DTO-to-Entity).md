@@ -15,6 +15,8 @@ For [compositions]() a merge by key is performed.
 - If the DTO and entity exist in both, source and target, its members are mapped, and the entity state is set to [Modified](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0). 
 - Finally if the entity exists in target only, its state is set to [Deleted](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0).
 
+The same logic is applied to aggregations and compositions for [reference and collection](https://learn.microsoft.com/en-us/ef/core/modeling/relationships?tabs=fluent-api%2Cfluent-api-simple-key%2Csimple-key) navigation properties.
+
 The result of the call to `dbContext.Map<TEntity>` is the root entity of the entity graph that has been loaded/created, and each entity on it has the right entity state set.
 To persist the changes made by the mapper, a regular call to `dbContext.SaveChanges` must be done, in the same way as if the mapping were done manually.
 The user may apply custom changes to the entity graph before doing the call.
