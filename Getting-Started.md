@@ -56,6 +56,5 @@ public class MyService
 }
 
 ```
-## See also:
-- [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C)
-- [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives) 
+
+![fiddler](https://dotnetfiddle.net/content/images/logo.png) [Getting started (.NET Fiddler)](https://dotnetfiddle.net/tiEm2C) 
