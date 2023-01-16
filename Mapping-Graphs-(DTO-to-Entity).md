@@ -1,4 +1,4 @@
-This library was coded to be extensible to other ORMs, and to map (graphs)[] of (DTOs)[] to (Entities)[] and DTOs to other DTOs, but the main and most useful feature is to map objects to Microsoft EntityFramework entities and set the correct (entity state)[https://learn.microsoft.com/en-us/ef/ef6/saving/change-tracking/entity-state].
+This library was coded to be extensible to other ORMs, and to map (graphs)[] of (DTOs)[] to (entities)[] and DTOs to other DTOs, but the main and most useful feature is to map objects to Microsoft EntityFramework entities and set the correct (entity state)[https://learn.microsoft.com/en-us/ef/ef6/saving/change-tracking/entity-state].
 
 ![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Mapping_Graphs_Diagram.png)
 
