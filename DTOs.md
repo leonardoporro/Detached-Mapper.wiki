@@ -6,7 +6,7 @@ Also, more types can be added using [extensions]().
 
 #### Entities are not always DTOs
 
-EntityFramework dropped self-tracking objects long ago, and replaced it by the ChangeTracker(https://learn.microsoft.com/en-us/ef/core/change-tracking/).
+EntityFramework dropped self-tracking objects long ago, and replaced it by the [ChangeTracker](https://learn.microsoft.com/en-us/ef/core/change-tracking/).
 This improvement provided nice clear and light entities which doesn't need to inherit from a specific entity base class.
 
 While some entities may work as DTOs, not all entities fit naturally into it. Some entities may have sensitive data, like User.Password, or Auditory, other entities have complex types that doens't work well with serialization, such as DbGeography.
