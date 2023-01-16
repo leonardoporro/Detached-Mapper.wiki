@@ -1,5 +1,10 @@
-In Maths, a graph is a structure made of connected nodes (vertices and edges). For the scope of this library an [Entity] or [DTO] graph is a structure where the nodes are objects and the connection is the reference created by an object pointing to another object.
+In Maths, a graph is a structure made of connected nodes (vertices and edges). For the scope of this library an [Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) or [DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs) graph is a structure where the nodes are objects and the connection is the reference created by an object pointing to another object.
 
 ![Graph](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Graphs.png)
 
 When a method is expecting a graph, it means the root entity along with a set or a subset of relationships is expected.
+
+The library supports:
+- [ORM mapping from a DTO to an Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-Entity)) where a query is performed and the given DTO data is mapped to the corresponding entities.
+
+ 
