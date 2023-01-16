@@ -4,7 +4,7 @@ Welcome to the Detached-Mapper wiki!
 - [Mapping Graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
   - [DTO to Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-Entity))
   - [DTO to DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-DTO))
-- Mapper Objects
+- Entities & DTOs
   - [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
   - [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
   - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
