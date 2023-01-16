@@ -6,7 +6,7 @@ The mapper copies data from a source of a given type to a target that might be o
 
 After loading the target graph, it is traversed (depth-first) and members are recursively mapped using the current [configuration]().
 
-[Primitive]() values are copied as-is or with some type conversion (e.g.: string to int). If there is any difference between source and target values, the entity state is set to [Modified](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0), otherwise, is set to [Unchanged](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0).
+[Primitive](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives) values are copied as-is or with some type conversion (e.g.: string to int). If there is any difference between source and target values, the entity state is set to [Modified](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0), otherwise, is set to [Unchanged](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0).
 
 In the case of [aggregations]() only the key members are mapped, and the rest of values are ignored, the entity state is set to Unchanged, because no changes should be done outside of the current scope, and also independent entities are supposed to exist before the current map is executed.
 
