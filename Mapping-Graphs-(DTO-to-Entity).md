@@ -12,7 +12,7 @@ In the case of [aggregations]() only the key members are mapped, and the rest of
 
 For [compositions]() a merge by key is performed. 
 - If the DTO exists in source but the entity doesn't exist in target, the entity is created and the entity state is set to [Addded](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0). 
-- If the DTO and entity exist in both, source and target, its members are mapped, and the entity state is set to [Modified}(https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0). 
+- If the DTO and entity exist in both, source and target, its members are mapped, and the entity state is set to [Modified](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0). 
 - Finally if the entity exists in target only, its state is set to [Deleted](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.entitystate?view=efcore-7.0).
 
 The result of the call to `dbContext.Map<TEntity>` is the root entity of the entity graph that has been loaded/created, and each entity on it has the right entity state set.
