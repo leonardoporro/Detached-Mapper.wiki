@@ -56,9 +56,4 @@ public class MyService
 }
 
 ```
-
-
-
-![fiddler](https://dotnetfiddle.net/content/images/logo.png) 
-
 Getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
