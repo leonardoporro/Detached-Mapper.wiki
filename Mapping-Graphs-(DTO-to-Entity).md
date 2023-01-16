@@ -1,3 +1,12 @@
+This library was coded to be extensible to other ORMs, and to map (graphs)[] of (DTOs)[] to (Entities)[] and DTOs to other DTOs, but the main and most useful feature is to map objects to Microsoft EntityFramework entities and set the correct (entity state)[https://learn.microsoft.com/en-us/ef/ef6/saving/change-tracking/entity-state].
+
+![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Mapping_Graphs_Diagram.png)
+
+
+
+
+
+
 Mapper takes a source [graph]() (i.e: a [DTO]() graph) and copies the values recursively into a target [entity graph](), using the current configuration.
 
 For the EntityFramework extension, source graph is passed as an argument by the user, then [key members]() are mapped and a query by key is executed to load the target entity graph.
@@ -11,4 +20,3 @@ In the case of [aggregations]() only the Key members are mapped, and the rest of
 
 For [compositions]() a merge by Key is performed. If the dto exists in source but not in target, the entity is created and the entity state is set to Add. If the dto and entity exist in both, source and target, its members are mapped, and the entity state is set to Modified. Finally if the entity exists in target only, its state is set to Delete.
 
-![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Mapping_Graphs_Diagram.png)
