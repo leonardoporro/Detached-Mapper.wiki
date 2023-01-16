@@ -21,5 +21,10 @@ Some technologies, like GraphQL encourage to have one DTO per action, so for exa
 
 ## Use good naming
 
-[Entity name] + DTO suffix (e.g. UserDTO) is usually a very bad name. DTO names should describe the purpose of it, such as CreateUserInput for CreateUserMethod, or CurrentUser for GetCurrentUser method.
-Generic names like UserDTO make difficult to find the classes when developing, and also prone to be reused when it should. For example a developer creates UserDTO for editing, then other developer reuses the class for GetCurrentUser, and returns fields that are no needed in that operation. In that case UserDTO and User are the same object and having the DTO looses its meaning. 
+[Entity name] + DTO suffix (e.g. UserDTO) is usually a very bad name.
+
+DTO names should describe the purpose of it, such as CreateUserInput for CreateUserMethod, or CurrentUser for GetCurrentUser method.
+
+Generic names like UserDTO make difficult to find the classes when developing, and also prone to be reused when it should. 
+
+For example a developer creates UserDTO for editing, then other developer reuses the class for GetCurrentUser, and returns fields that are no needed in that operation. In that case UserDTO and User are the same object and having the DTO looses its meaning. 
