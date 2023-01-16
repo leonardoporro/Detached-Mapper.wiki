@@ -9,6 +9,11 @@ Welcome to the Detached-Mapper wiki!
   - [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
   - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
 - Mapper Schemas
-- [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
-- [Complex types]()
-- [Collections]()
+  - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
+  - [Complex types]()
+  - [Collections]()
+- Associations
+  - [Aggregation]()
+  - [Composition]()
+- Configuration
+  
