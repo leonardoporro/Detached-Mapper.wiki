@@ -10,8 +10,10 @@
   - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
   - [Complex types]()
   - [Collections]()
-- Associations
+- [Associations]()
   - [Aggregation]()
   - [Composition]()
-- Configuration
+- Entity Framework
+  - [Configuration]()
+  - [Foreign Keys]()
   
