@@ -21,4 +21,4 @@ The result of the call to `dbContext.Map<TEntity>` is the root entity of the ent
 To persist the changes made by the mapper, a regular call to `dbContext.SaveChanges` must be done, in the same way as if the mapping were done manually.
 The user may apply custom changes to the entity graph before doing the call.
 
-For clarity, this example uses Entity name + DTO for the source objects, that's probably not the best approach, there are some suggestions on[Entity as DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs).
+For clarity, this example uses Entity name + DTO for the source objects, that's probably not the best approach, there are some suggestions on [Entity as DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs).
