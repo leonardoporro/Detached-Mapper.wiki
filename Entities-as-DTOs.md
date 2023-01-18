@@ -27,4 +27,4 @@ DTO names should describe the purpose of it, such as CreateUserInput for CreateU
 
 Generic names like UserDTO make difficult to find the classes when developing, and also prone to be reused when it should. 
 
-For example a developer creates UserDTO for editing, then other developer reuses the class for GetCurrentUser, and returns fields that are no needed in that operation. In that case UserDTO and User are the same object and having the DTO looses its meaning. 
+For example a developer creates UserDTO for editing, then other developer reuses the class for GetCurrentUser, and returns fields that are no needed in that operation. In that case UserDTO and User are the mainly the same object and having the DTO doesn't add value.
