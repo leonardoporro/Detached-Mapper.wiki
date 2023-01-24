@@ -1,6 +1,6 @@
 A DTO (Data Transfer Object) is an object designed to carry data. Usually DTOs are plain classes with data properties and no methods or calls, other than annotations or small routines related to serialization or validation.
 
-In the scope of this library a DTO can be the same [entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) being mapped, or a regular class with a subset of the original entity properties, or an anonymous class, or a dictionary or JSON.
+In the scope of this library a DTO is the input or source value for the mapping, and can be the same [entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) being mapped, or a regular class with a subset of the original entity properties, or an anonymous class, or a dictionary or JSON.
 
 ##### Mapping from the same entity
 The same entity type can be used as input data for mapping.
