@@ -60,7 +60,15 @@ public class Invoice
 If attributes are not desired in models, or multiple [profiles]() are needed, then [fluent configuration]() can be used to set the association type.
 
 ```csharp
-
+optionsBuilder.UseMapping(profiles =>
+{
+   profiles.Default(config =>
+   {
+      config.Type<Invoice>()
+         .Member(i => i.InvoiceType).Aggregation()
+         .Member(i => i.Rows).Composition();
+   });          
+});
 ```
 
 
