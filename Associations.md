@@ -7,7 +7,7 @@ In the scope of this library we work with two subsets of associations: Aggregati
 Is a weak type of association where each entity has business logic meaning by itself and doesn't need to be linked to another entity. For example `User` has a `Role` but both may exist before they are associated and can continue existing if one of them is deleted.
 
 In a map operation, aggregation fields are not updated, and aggregation entity must exist before the call to Map is executed. 
-In the previous example, let's define an UpdateUser operation that calls Map<User>([some dto..]). It is expected that all Roles exists before UpdateUser is called, as it is not correct to create new Roles in an UpdateUser operation. Also it is not expected for UpdateUser to change the name of a Role, that's why Role fields are not updated.
+In the previous example, let's define an `UpdateUser()` operation that calls `dbContext.Map<User>([some dto..])`. It is expected that all `Roles` exists before `UpdateUser()` is called, as it is not correct to create new `Roles` in an `UpdateUser()` operation. Also it is not expected for `UpdateUser()` to change the `Name` field of a Role, that's why `Role` fields are not updated.
 
 
 ### Composition
