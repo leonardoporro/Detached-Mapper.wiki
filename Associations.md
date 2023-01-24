@@ -35,3 +35,5 @@ The most important thing about associations is that **aggregations define the bo
  
 In this example, `UpdateUser()`, `UpdateRole()` and `UpdateGroup()` should be handled as separate map operations and won't update fields of entities out of the scope.
 
+
+## Configuration
