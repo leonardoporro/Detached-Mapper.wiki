@@ -46,15 +46,13 @@ Attributes reside in Detached.Attributes nuget package and doesn't force to add 
 ```csharp
 public class Invoice
 {
-    public virtual int Id { get; set; }
+    public int Id { get; set; }
 
     [Aggregation]
-    public virtual InvoiceType InvoiceType { get; set; }
+    public InvoiceType InvoiceType { get; set; }
 
     [Composition]
-    public virtual List<InvoiceRow> Rows { get; set; }
-
-    public virtual ShippingAddress ShippingAddress { get; set; }
+    public List<InvoiceRow> Rows { get; set; }
 }
 ```
 
