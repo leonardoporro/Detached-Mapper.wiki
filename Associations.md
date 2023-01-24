@@ -59,7 +59,7 @@ public class Invoice
 ```
 
 ##### Fluent configuration
-If attributes are not desired in models, or multiple profiles are needed, then fluent configuration must be used to set the association type.
+If attributes are not desired in models, or multiple profiles are needed, then fluent configuration can be used to set the association type.
 
 ```csharp
 
