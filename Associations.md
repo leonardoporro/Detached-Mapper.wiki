@@ -33,5 +33,5 @@ The most important thing about associations is that **aggregations define the bo
 
 ![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Associations.png)
  
-
+In this example, `UpdateUser()`, `UpdateRole()` and `UpdateGroup()` should be handled as separate map operations and won't update fields of entities out of the scope.
 
