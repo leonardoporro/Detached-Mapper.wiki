@@ -44,18 +44,18 @@ Aggregation and composition are business concepts so need to be manually defined
 Attributes reside in Detached.Attributes nuget package and doesn't force to add EntityFramework or any other package to the project containing models (if any). 
 
 ```csharp
-    public class Invoice
-    {
-        public virtual int Id { get; set; }
+public class Invoice
+{
+    public virtual int Id { get; set; }
 
-        [Aggregation]
-        public virtual InvoiceType InvoiceType { get; set; }
+    [Aggregation]
+    public virtual InvoiceType InvoiceType { get; set; }
 
-        [Composition]
-        public virtual List<InvoiceRow> Rows { get; set; }
+    [Composition]
+    public virtual List<InvoiceRow> Rows { get; set; }
 
-        public virtual ShippingAddress ShippingAddress { get; set; }
-    }
+    public virtual ShippingAddress ShippingAddress { get; set; }
+}
 ```
 
 ##### Fluent configuration
