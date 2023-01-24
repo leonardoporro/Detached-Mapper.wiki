@@ -33,7 +33,27 @@ The most important thing about associations is that **aggregations define the bo
 
 ![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Associations.png)
  
-In this example, `UpdateUser()`, `UpdateRole()` and `UpdateGroup()` should be handled as separate map operations and won't update fields of entities out of the scope.
-
+In this example, `UpdateUser()`, `UpdateRole()` and `UpdateGroup()` should be handled as separate map operations and won't update fields of entities out of the scope (i.e.: out of the composition).
 
 ## Configuration
+Aggregation and composition are business concepts so need to be manually defined for each association.
+
+##### Attribute configuration
+
+`[Aggregation]` and `[Composition]` attributes can be used to configure the association type of a property that points to another entity or collection of entities.
+Attributes reside in Detached.Attributes nuget package and doesn't force to add EntityFramework or any other package to the project containing models (if any). 
+
+```csharp
+
+```
+
+##### Fluent configuration
+If attributes are not desired in models, or multiple profiles are needed, then fluent configuration must be used to set the association type.
+
+```csharp
+
+```
+
+
+
+
