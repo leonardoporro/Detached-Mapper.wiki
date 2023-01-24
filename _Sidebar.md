@@ -2,14 +2,13 @@
 - [Mapping Graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
   - [DTO to Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-Entity))
   - [DTO to DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-DTO))
-- Entities & DTOs
-  - [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
-  - [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
-  - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
-- Mapper Schemas
+- [Mapper Types & Schemas]()
   - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
-  - [Complex types](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
+  - [Complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
   - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collections)
+  - [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
+  - [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
+  - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
 - [Associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations)
 - Entity Framework
   - [Foreign Keys]()
