@@ -13,12 +13,12 @@ In the previous example, let's define an `UpdateUser()` operation that calls `db
 ### Composition
 
 Is a strong type of association, in which one entity is a root or parent and owns one or more entites which won't have any business value if the parent is removed.
-For example `Invoice` owns many `InvoiceRow` containing the details of each item in a sell operation, so InvoiceRow doesn't have any meaning and can't exist without Invoice.
-Usually, deleting the Invoice would also delete the associated InvoiceRows, as if it were a whole document.
+For example `Invoice` owns many `InvoiceRow` containing the details of each item in a sell operation, so `InvoiceRow` doesn't have any meaning and can't exist without `Invoice`.
+Usually, deleting the Invoice would also delete the associated `InvoiceRows`, as if it were a whole document.
 
 In a map operation, compositions are updated recursively. 
-Let's define an UpdateInvoice for the previous example. It is expected that a call to UpdateInvoice updates the Invoice and its Rows, as a whole document. 
-InoviceRows are merged by key, so if the InvoiceRow exist in:
+Let's define an `UpdateInvoice()` for the previous example. It is expected that a call to `UpdateInvoice()` updates the `Invoice` and its `InvoiceRows`, as a whole document. 
+`InoviceRows` are merged by key, so if the entity exist in:
 - both, the source dto and the target database entity: their fields are merged. 
 - the source DTO only, it is created
 - the target database entitiy only, it is deleted.
