@@ -1,4 +1,4 @@
-In Maths, a graph is a structure made of connected nodes (vertices and edges). For the scope of this library an [entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) or [DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs) graph is a structure where the nodes are objects and the connections are [associations]().
+In Maths, a graph is a structure made of connected nodes (vertices and edges). For the scope of this library an [entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) or [DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs) graph is a structure where the nodes are objects and the connections are [associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations).
 
 ![Graph](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Graphs.png)
 
