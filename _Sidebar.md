@@ -8,10 +8,9 @@
   - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
 - Mapper Schemas
   - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
-  - [Complex types]()
-  - [Collections]()
-- [Associations]()
+  - [Complex types](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
+  - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collections)
+- [Associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations)
 - Entity Framework
-  - [Configuration]()
   - [Foreign Keys]()
   
