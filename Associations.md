@@ -18,6 +18,8 @@ Usually, deleting the Invoice would also delete the associated `InvoiceRows`, as
 
 In a map operation, compositions are updated recursively. 
 Let's define an `UpdateInvoice()` for the previous example. It is expected that a call to `UpdateInvoice()` updates the `Invoice` and its `InvoiceRows`, as a whole document. 
+
+
 `InoviceRows` are merged by key, so if the entity exist in:
 - both, the source dto and the target database entity: their fields are merged. 
 - the source DTO only, it is created
