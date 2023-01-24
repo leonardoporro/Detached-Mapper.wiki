@@ -11,8 +11,6 @@
   - [Complex types]()
   - [Collections]()
 - [Associations]()
-  - [Aggregation]()
-  - [Composition]()
 - Entity Framework
   - [Configuration]()
   - [Foreign Keys]()
