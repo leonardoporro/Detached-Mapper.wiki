@@ -30,6 +30,8 @@ Let's define an `UpdateInvoice()` for the previous example. It is expected that 
 The library maps entity [graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs), that are usually a subset of bigger graphs containing more entities. If all entities are associated, the entire database might be one single large graph.
 
 The most important thing about associations is that **aggregations define the boundaries**  of a map operation while compositions define nodes of the graph that will be included in the subset that is being updated.
+
+![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Associations.png)
  
 
 
