@@ -1,4 +1,4 @@
-The mapper handles different types, and different behaviors for the same type, in order to avoid confusions with Type, Object and other reserved words they was grouped in this Artifacts category.
+A schema is a .NET clr type with an associated mapping behavior and/or [mapper factory}().
 
 #### [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
 Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc.  Or, any other type whose members or items shouldn't be recursively mapped, for example DbGeography.
