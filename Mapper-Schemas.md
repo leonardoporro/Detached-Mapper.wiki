@@ -1,4 +1,6 @@
-A schema is a .NET clr type with an associated mapping behavior and/or [mapper factory}().
+A schema is a regular .NET type or set of types, with an associated mapping behavior and/or [mapper factory}().
+
+## These schemas are actually handled by the mapper
 
 #### [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
 Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc.  Or, any other type whose members or items shouldn't be recursively mapped, for example DbGeography.
