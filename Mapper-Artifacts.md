@@ -1,7 +1,7 @@
 The mapper handles different types, and different behaviors for the same type, in order to avoid confusions with Type, Object and other reserved words they was grouped in this Artifacts category.
 
 #### [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
-Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc. Or any other type whose members or items shouldn't be recursively mapped.
+Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc.  Or, any other type whose members or items shouldn't be recursively mapped, for example DbGeography.
 
 #### [Complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
 Type with members (i.e.: properties) that should be inspected and recursively mapped.
