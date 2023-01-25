@@ -13,4 +13,4 @@ Type with items, each item can be a primitive or a complex and should be inspect
 It's a complex with a special 'entity' flag and one or more member defined as key. The mapper recognizes the flag and applies comparisons by key and object merging to keep the ORM states (EntityFramework) working.
 
 #### [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
-Complex type which is used as the source (input) of a Map operation. It doesn't need to have a key defined, but the key members of the target entity in a mapping operation should be defined in the source DTO.
+Complex type which is used as the source (input) of a Map operation. It doesn't need to have key members defined, but the key members of the target entity in a mapping operation should be defined in the source DTO.
