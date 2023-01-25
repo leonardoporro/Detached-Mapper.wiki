@@ -1,6 +1,4 @@
-Associations are relationships between [entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities).
-
-In the scope of this library we work with two subsets of associations: Aggregations & Compositions
+Associations are relationships between [entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities). For the scope of this library we work with two subsets of associations: Aggregations & Compositions
 
 ## Aggregation
 
