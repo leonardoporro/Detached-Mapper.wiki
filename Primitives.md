@@ -8,6 +8,8 @@ Notice that any type can be configured as a primitive, even if it has members or
 
 There are other custom or 3rd party types that may need to be treated as primitives, eg.: `System.Data.Spatial.DbGeography`, otherwise errors will occur as those types are not suitable to member by member mapping.
 
+## Configuration
+
 In order to mark a type as _primitive_, add it to the Primitives list when configuring the library: 
 
 ```csharp
