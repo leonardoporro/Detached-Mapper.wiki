@@ -6,7 +6,9 @@ Is a weak type of association where each entity has business logic meaning by it
 
 In a map operation, aggregation fields are not updated, and aggregation entity must exist before the call to Map is executed. 
 
-In the previous example, let's define an `UpdateUser()` operation that calls `dbContext.Map<User>([some dto..])`. It is expected that all `Roles` exists before `UpdateUser()` is called, as it is not correct to create new `Roles` in an `UpdateUser()` operation. Also it is not expected for `UpdateUser()` to change the `Name` field of a Role, that's why `Role` fields are not updated.
+In the previous example, let's define an `UpdateUser()` operation that calls `dbContext.Map<User>([some dto..])`. It is expected that:
+- All `Roles` exists before `UpdateUser()` is called, as it is not correct to create new `Roles` in an `UpdateUser()` operation. 
+- It is not expected that `UpdateUser()` changes fields for Role (e.g.: `Name`), that's why `Role` fields are not updated.
 
 
 ## Composition
