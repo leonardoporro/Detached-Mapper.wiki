@@ -3,7 +3,7 @@ Entities are [complex artifacts](https://github.com/leonardoporro/Detached-Mappe
 An entity has a set of members that can be [primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives), [collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collections) or other entities. 
 A recursive call to map is done for entity and collection of entity members configured as [associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations). Values of members flagged as key are used to determine if a [DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-DTO)) or source entity and a target entity instances represents the same real thing and should be merged.
  
-Members can be individually configured to be excluded from the mapping operation, mapped to a different member or even apply some logic when a value is get or set, in same way it is done for [complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
+Members can be individually configured to be excluded from the mapping operation, mapped to a different member or even apply some logic when a value is get or set, in same way it is done for [complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes).
 
 ## Configuration
 
