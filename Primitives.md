@@ -4,9 +4,10 @@ The mapper copies _primitives_ as-is without inspecting members or iterators. Ta
 
 The list of built-in primitives can be found [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34).
 
-Notice that any type can be configured as a primitive, even if it has members or items. eg.: `string` is an array of `char`, but for mapping purposes, we don't want to map it char by char but just copy the entire string value.
+## Mapper primitives are not .NET primitives
+Any clr type can be configured as a primitive, even if it has members or items. For example, `string` is an array of `char`, but for mapping purposes, it is not desired for string to be mapped char by char but just copied entirely, so that it is flagged as primitive by default.
 
-There are other custom or 3rd party types that may need to be treated as primitives, eg.: `System.Data.Spatial.DbGeography`, otherwise errors will occur as those types are not suitable to member by member mapping.
+There are other custom and/or 3rd party types that should behave as an atomic value, like `string`. For example, inspecting `System.Data.Spatial.DbGeography` from SQL Spatial library to try to map it member by member generates several runtime errors. Configuring those types as primitives will, most of the times, solve the errors.
 
 ## Configuration
 
