@@ -6,6 +6,7 @@ A recursive call to map is done for entity and collection of entity members conf
 Members can be individually configured to be excluded from the mapping operation, mapped to a different member or even apply some logic when a value is get or set, in same way it is done for [complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes).
 
 ## Configuration
+For EntityFramework, all the entities along with their keys defined in the DbContext are automatically flagged, so **no configuration is actually needed**. However, for testing, samples or extensions, standalone class (i.e.: not a part of a DbContext) can be configured as entities.
 
 ##### Annotated configuration
 ```csharp
