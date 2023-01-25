@@ -8,7 +8,7 @@ In a map operation, aggregation fields are not updated, and aggregation entity m
 
 In the previous example, let's define an `UpdateUser()` operation that calls `dbContext.Map<User>([some dto..])`. It is expected that:
 - All `Roles` exists before `UpdateUser()` is called, as it is not correct to create new `Roles` in an `UpdateUser()` operation. 
-- It is not expected that `UpdateUser()` changes fields for Role (e.g.: `Name`), that's why `Role` fields are not updated.
+- `UpdateUser()` doesn't change fields of Role entity (e.g.: `Name`), that's why `Role` fields are not updated.
 
 
 ## Composition
