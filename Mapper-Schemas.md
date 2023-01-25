@@ -6,13 +6,14 @@ A schema is a regular .NET type or set of types, with an associated mapping beha
 Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc.  Or, any other type whose members or items shouldn't be recursively mapped, for example DbGeography.
 
 #### [Complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
-Type with members (i.e.: properties) that should be inspected and recursively mapped.
+Schema with a set of members (i.e.: properties) that should be inspected and recursively mapped.
 
 #### [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collections)
-Type with items, each item can be a primitive or a complex and should be inspected and mapped recursively.
+Schema with items, that should be iterated and recursively mapped. 
 
 #### [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
-It's a complex with a special 'entity' flag and one or more member defined as key. The mapper recognizes the flag and applies comparisons by key and object merging to keep the ORM states (EntityFramework) working.
+It's a complex schema with a special _entity_ flag and one or more members defined as key. 
+The mapper handles entity schemas diferently than complex, doing comparisons by key and merging, to keep the [graph}(https://github.com/leonardoporro/Detached-Mapper/wiki/Graphs) in sync with the ORMs.
 
 #### [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
 Complex type which is used as the source (input) of a Map operation. It doesn't need to have key members defined, but the key members of the target entity in a mapping operation should be defined in the source DTO.
