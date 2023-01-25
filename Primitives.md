@@ -1,6 +1,6 @@
-A simple, plain type with no members or elements, usually mapped to a single field of a database, eg.: `string, int, bool`.
+A simple, plain schema with no members or elements, usually mapped to a single field of a database, and often represented by a .NET plain value such as `string, int, bool`.
 
-The mapper copies _primitives_ as-is without trying to recursively iterate members or items. Target values are overwritten.
+The mapper copies _primitives_ as-is without inspecting members or iterators. Target values are overwritten, there are no merge for primitives.
 
 The list of built-in primitives can be found [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers/MapperOptions.cs?plain=1#L34).
 
