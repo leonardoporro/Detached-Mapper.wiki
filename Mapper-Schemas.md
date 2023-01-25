@@ -1,4 +1,4 @@
-A schema is a regular .NET type or set of types, with an associated mapping behavior and/or [mapper factory}().
+A schema is a regular .NET type or set of types, with an associated mapping behavior and/or [mapper factory]().
 
 ## Schemas handled by the mapper
 
