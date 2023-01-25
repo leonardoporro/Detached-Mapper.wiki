@@ -1,6 +1,8 @@
 Entities are [complex types]() distinguishable from other entities by one or more members configured as key.
 
-#### Using attributes:
+## Configuration
+
+##### Annotated configuration
 ```csharp
 [Entity] 
 public class Invoice
@@ -10,7 +12,7 @@ public class Invoice
 }
 ```
 
-#### Using fluent:
+#### Fluent configuration
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
 {
