@@ -2,7 +2,7 @@
 - [Mapping Graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
   - [DTO to Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-Entity))
   - [DTO to DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-DTO))
-- [Mapper Artifacts](https://github.com/leonardoporro/Detached-Mapper/wiki/Artifacts)
+- [Mapper Artifacts](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapper-Artifacts)
   - [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
   - [Complexes](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes)
   - [Collections](https://github.com/leonardoporro/Detached-Mapper/wiki/Collections)
