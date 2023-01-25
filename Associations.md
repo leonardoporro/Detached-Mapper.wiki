@@ -40,7 +40,7 @@ In this example, `UpdateUser()`, `UpdateRole()` and `UpdateGroup()` should be ha
 ## Configuration
 Aggregation and composition are business concepts so need to be manually defined for each association.
 
-##### Attribute configuration
+##### Annotated configuration
 
 `[Aggregation]` and `[Composition]` attributes can be used to configure the association type of a property that points to another entity or collection of entities.
 Attributes reside in Detached.Attributes nuget package and doesn't force to add EntityFramework or any other package to the project containing models (if any). 
