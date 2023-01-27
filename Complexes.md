@@ -29,13 +29,30 @@ services.AddDbContext<MainDbContext>(cfg =>
 });
 ```
 
-#### Members
-- Exclude (i.e.: ignore)
+### Customize Accessors
 
 ##### Fluent configuration
 
 ```csharp
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   ...
+   cfg.UseMapping(opts => {
+       opts.Type<TargetEntity>()
+           .Member(m => m.Value)
+           .Setter((@this, value, mapContext) =>
+               {
+                    @this.Value = value + 1;
+               });
 
+       opts.Type<SourceEntity>()
+           .Member(m => m.Value)
+           .Getter((@this, mapContext) =>
+              {
+                   return @this.Value + 1;
+              });
+   });
+});
 ```
 
 ### Customize accessors
