@@ -28,61 +28,20 @@ services.AddDbContext<MainDbContext>(cfg =>
    });
 });
 ```
-
-### Customize Accessors
-
-##### Fluent configuration
-
-```csharp
-services.AddDbContext<MainDbContext>(cfg =>
-{
-   ...
-   cfg.UseMapping(opts => {
-       opts.Type<TargetEntity>()
-           .Member(m => m.Value)
-           .Setter((@this, value, mapContext) =>
-               {
-                    @this.Value = value + 1;
-               });
-
-       opts.Type<SourceEntity>()
-           .Member(m => m.Value)
-           .Getter((@this, mapContext) =>
-              {
-                   return @this.Value + 1;
-              });
-   });
-});
-```
-
-### Customize Accessors
+### Exclude members
  
-##### Fluent configuration
-
+##### Annotated configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+public class Entity
 {
-   ...
-   cfg.UseMapping(opts => {
-       opts.Type<TargetEntity>()
-           .Member(m => m.Value)
-           .Setter((@this, value, mapContext) =>
-               {
-                    @this.Value = value + 1;
-               });
+   public string Text1 { get; set; }
 
-       opts.Type<SourceEntity>()
-           .Member(m => m.Value)
-           .Getter((@this, mapContext) =>
-              {
-                   return @this.Value + 1;
-              });
-   });
-});
+   [NotMapped]
+   public string Text2 { get; set; }
+}
 ```
 
 ##### Fluent configuration
-
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
 {
@@ -94,21 +53,33 @@ services.AddDbContext<MainDbContext>(cfg =>
                {
                     @this.Value = value + 1;
                });
-
-       opts.Type<SourceEntity>()
-           .Member(m => m.Value)
-           .Getter((@this, mapContext) =>
-              {
-                   return @this.Value + 1;
-              });
    });
 });
 ```
 
 ### Customize accessors
 
+##### Fluent configuration
 ```csharp
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   ...
+   cfg.UseMapping(opts => {
+       opts.Type<TargetEntity>()
+           .Member(m => m.Value)
+           .Setter((@this, value, mapContext) =>
+               {
+                    @this.Value = value + 1;
+               });
 
+       opts.Type<SourceEntity>()
+           .Member(m => m.Value)
+           .Getter((@this, mapContext) =>
+              {
+                   return @this.Value + 1;
+              });
+   });
+});
 ```
 
 
