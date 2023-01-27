@@ -1,6 +1,6 @@
 Mapper types are regular .NET types associated to a certain behavior and/or specific [mapper / mapper factory]().
 
-## Types handled by the mapper
+## Mapper Types handled
 
 #### [Primitives](https://github.com/leonardoporro/Detached-Mapper/wiki/Primitives)
 Simple, plain values, with no members or indexers, such as `int`, `string`, `bool`, etc.  
