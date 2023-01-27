@@ -89,6 +89,7 @@ services.AddDbContext<MainDbContext>(cfg =>
 ```
 
 ### Customize accessors
+Custom code can be executed when getting source values or setting target values in a map operation.
 
 ##### Fluent configuration
 ```csharp
