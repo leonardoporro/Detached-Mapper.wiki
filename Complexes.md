@@ -15,8 +15,7 @@ Members can be renamed, ignored, removed and custom code may be added to getters
 
 ## Configuration
 
-#### Constructor
-- Customize constructor
+### Customize constructor
 
 ##### Fluent configuration
 
@@ -39,7 +38,7 @@ services.AddDbContext<MainDbContext>(cfg =>
 
 ```
 
-- Customize accessors
+### Customize accessors
 
 ```csharp
 
