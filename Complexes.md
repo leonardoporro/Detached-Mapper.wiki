@@ -16,6 +16,7 @@ Members can be renamed, ignored, removed and custom code may be added to getters
 ## Configuration
 
 ### Customize constructor
+Specify an expression used to build a new instance.
 
 ##### Fluent configuration
 
@@ -28,11 +29,12 @@ services.AddDbContext<MainDbContext>(cfg =>
    });
 });
 ```
-### Exclude members
- 
+### Exclude members (Type)
+Ignore the specified members in all map operation for the any type combination.
+
 ##### Annotated configuration
 ```csharp
-public class Entity
+public class TargetEntity
 {
    public string Text1 { get; set; }
 
@@ -47,12 +49,20 @@ services.AddDbContext<MainDbContext>(cfg =>
 {
    ...
    cfg.UseMapping(opts => {
-       opts.Type<TargetEntity>()
-           .Member(m => m.Value)
-           .Setter((@this, value, mapContext) =>
-               {
-                    @this.Value = value + 1;
-               });
+       opts.Type<TargetEntity>().Member(m => m.Text2).Exclude();
+   });
+});
+```
+### Exclude members (Map)
+Ignore the specified members in all map operations for the given type combination.
+
+##### Fluent configuration
+```csharp
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   ...
+   cfg.UseMapping(opts => {
+        config.Type<Invoice>().FromType<InvoiceDTO>().Member(m => m.InvoiceType).Exclude();
    });
 });
 ```
