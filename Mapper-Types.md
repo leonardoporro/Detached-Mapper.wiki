@@ -19,10 +19,10 @@ Usually .NET enumerables, except for `string` and any other type configured as p
 
 #### [Entities](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities)
 It's a complex type with a special _entity_ flag and one or more members defined as key. 
-The mapper handles entity schemas diferently than complex, doing comparisons by key and merging, to keep the [graph](https://github.com/leonardoporro/Detached-Mapper/wiki/Graphs) in sync with the ORMs.
+The mapper handles entity types diferently than complex types, doing comparisons by key and merging as needed, to keep the [graph](https://github.com/leonardoporro/Detached-Mapper/wiki/Graphs) in sync with the ORMs.
 
 #### [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
-Complex schema, similar to an entity, but used as the source (input) of a Map operation while the entity is the target. 
+Complex type, similar to an entity, but used as the source (input) of a Map operation while the entity is the target. 
 It doesn't need to have key members defined, but the key members of the target entity should exist and have a value in source DTO.
 
 
