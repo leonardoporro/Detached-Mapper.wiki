@@ -13,7 +13,7 @@ Members are variables associated with the complex type. They can be represented 
 A member should have a _name_ and a _getter and setter_ that changes depending on the handled type. Property getters and setters for .NET classes, indexer[] for `Dictionary<string, object>` or any other accessor for custom types.
 Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
 
-## Configurations
+## Configuration
 
 #### Constructor
 
