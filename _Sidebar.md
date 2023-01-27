@@ -13,5 +13,5 @@
 - Entity Framework
   - [Foreign Keys]()
 - Extensions
-  - [Custom Schemas](https://github.com/leonardoporro/Detached-Mapper/wiki/Custom-Schemas)
+  - [Custom Types](https://github.com/leonardoporro/Detached-Mapper/wiki/Custom-Types)
   
