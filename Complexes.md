@@ -73,8 +73,8 @@ services.AddDbContext<MainDbContext>(cfg =>
 });
 ```
 
-### Map a member from a given source member
-Map a member from a different member name and type.
+### Member source
+Map a member from an arbitrary expression, including one or more different members of different types.
 
 ##### Fluent configuration
 ```csharp
@@ -83,25 +83,10 @@ services.AddDbContext<MainDbContext>(cfg =>
    ...
    cfg.UseMapping(opts => {
         config.Type<User>().FromType<UserDTO>()
-               .Member(u => u.Id).FromMember(u => u.Key)
+               .Member(u => u.Id).FromValue(u => u.Key)
    });
 });
 ```
-
-### Map a member from a given source expression
-Ignore the specified members in all map operations for the given type combination.
-
-##### Fluent configuration
-```csharp
-services.AddDbContext<MainDbContext>(cfg =>
-{
-   ...
-   cfg.UseMapping(opts => {
-        config.Type<Invoice>().FromType<InvoiceDTO>().Member(m => m.InvoiceType).Exclude();
-   });
-});
-```
-
 
 ### Customize accessors
 
