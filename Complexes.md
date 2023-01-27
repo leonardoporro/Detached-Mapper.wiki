@@ -16,15 +16,22 @@ Members can be renamed, ignored, removed and custom code may be added to getters
 ## Configuration
 
 #### Constructor
+- Customize constructor
 
 ##### Fluent configuration
 
 ```csharp
-
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   ...
+   cfg.UseMapping(opts => {
+      opts.Type<Invoice>().Constructor(c => new Invoice(1));
+   });
+});
 ```
-
 
 #### Members
+- Exclude (i.e.: ignore)
 
 ##### Fluent configuration
 
@@ -32,5 +39,10 @@ Members can be renamed, ignored, removed and custom code may be added to getters
 
 ```
 
+- Customize accessors
+
+```csharp
+
+```
 
 
