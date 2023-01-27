@@ -5,3 +5,32 @@ A complex is a type that contains a set of members and a constructor. It is usua
 - `JsonObject` where each value node represents a member.
 - Any other custom type that can hold a set of member _name _-> _value_ pairs.
 
+Complexes can be seen as an abstraction of a regular object, and they can be extended to handle [custom types]().
+
+## Members
+
+Members are variables associated with the complex type. They can be represented by propertes for .NET classes, key-value pairs for `Dictionary<string, object>`) or any other slot that can contain named values for custom types.
+A member should have a _name_ and a _getter and setter_ that changes depending on the handled type. Property getters and setters for .NET classes, indexer[] for `Dictionary<string, object>` or any other accessor for custom types.
+Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
+
+## Configurations
+
+#### Constructor
+
+##### Fluent configuration
+
+```csharp
+
+```
+
+
+#### Members
+
+##### Fluent configuration
+
+```csharp
+
+```
+
+
+
