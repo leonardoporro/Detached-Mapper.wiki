@@ -1,5 +1,3 @@
-###### Getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
-
 ## Install Nu-Get package
 ```shell
 dotnet add package Detached.Mappers.EntityFramework
@@ -58,3 +56,11 @@ public class MyService
 }
 
 ```
+
+## Next steps
+- Check getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
+- Read [Mapping graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
+
+
+
+
