@@ -77,7 +77,7 @@ services.AddDbContext<MainDbContext>(cfg =>
 });
 ```
 
-### Member source
+### Member computed value
 Map a member from an arbitrary expression, including one or more different members of different types.
 
 ##### Fluent configuration
@@ -91,7 +91,7 @@ services.AddDbContext<MainDbContext>(cfg =>
    });
 });```
 
-
+### Member source
 Map a member from anorher member (i.e.: map to a different member name).
 
 ##### Fluent configuration
