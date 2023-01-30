@@ -26,7 +26,7 @@ services.AddDbContext<MainDbContext>(cfg =>
 
 # Members
 
-Members are variables associated with the complex type. They can be represented by propertes for .NET classes, key-value pairs for `Dictionary<string, object>`) or any other slot that can contain named values for custom types.
+Members are variables associated with the complex type. They can be represented by propertes for .NET classes, key-value pairs (for `Dictionary<string, object>`) or any other slot that can contain named values for custom types.
 
 ## Accessors
 Members have _getter and setter_ in order to allow the mapper to read and write values. Different types have different ways to access its values, for example:
