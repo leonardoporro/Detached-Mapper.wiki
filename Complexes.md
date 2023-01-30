@@ -8,7 +8,6 @@ A complex is a type that contains a set of members and a constructor. It is usua
 Complexes can be seen as an abstraction of a regular object, and they can be extended to handle [custom types]().
 
 ## Configuration
-Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
 
 ### Customize constructor
 Specify an expression used to build a new instance.
@@ -36,6 +35,7 @@ Members have _getter and setter_ in order to allow the mapper to read and write 
 - `Dictionary<string, object>` has entries and the accessor is the `indexer []` or the TryGetValue / Add methods.
 
 ## Configuration
+Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
 
 ### Exclude members (Type)
 Ignore the specified members in all map operation for the any type combination.
