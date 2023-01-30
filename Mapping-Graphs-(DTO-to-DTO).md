@@ -31,3 +31,7 @@ All configurations applied to the mapper when UseMapping was called are also app
       public int Value { get; set; }
  }
 ```
+No profile is supported but as many Mappers as needed can be created.
+
+**IMPORTANT!**: Mappers instance contains a cache of a runtime compiled code and instances responsible to quickly perform mappings. Recreating this is very expensive so please handle mappers as singletons.
+
