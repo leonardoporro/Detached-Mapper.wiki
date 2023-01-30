@@ -83,10 +83,25 @@ services.AddDbContext<MainDbContext>(cfg =>
    ...
    cfg.UseMapping(opts => {
         config.Type<User>().FromType<UserDTO>()
-               .Member(u => u.Id).FromValue(u => u.Key)
+               .Member(u => u.Id).FromValue(u => u.Key + "_id")
+   });
+});```
+
+
+Map a member from anorher member (i.e.: map to a different member name).
+
+##### Fluent configuration
+```csharp
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   ...
+   cfg.UseMapping(opts => {
+        config.Type<User>().FromType<UserDTO>()
+               .Member(u => u.Id).FromMember(u => u.Key)
    });
 });
 ```
+
 
 ### Customize accessors
 Custom code can be executed when getting source values or setting target values in a map operation.
@@ -113,5 +128,3 @@ services.AddDbContext<MainDbContext>(cfg =>
    });
 });
 ```
-
-
