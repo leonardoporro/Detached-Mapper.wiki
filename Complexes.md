@@ -1,4 +1,4 @@
-A complex is a type that contains a set of members and a constructor. It is usually a .NET class but it extends to any other structure that can represent a set of member->value pairs (i.e.: members, properties), such as:
+A complex is a type that contains a set of members and a constructor. It is usually a .NET `class` but it extends to any other structure that can represent a set of name->value pairs (i.e.: members, properties), such as:
 
 - Anonymous classes, are handled just as regular ones.
 - `Dictionary<string, object>`, each key-pair value represents a member,
@@ -7,15 +7,8 @@ A complex is a type that contains a set of members and a constructor. It is usua
 
 Complexes can be seen as an abstraction of a regular object, and they can be extended to handle [custom types]().
 
-## Members
-
-Members are variables associated with the complex type. They can be represented by propertes for .NET classes, key-value pairs for `Dictionary<string, object>`) or any other slot that can contain named values for custom types.
-A member should have a _name_ and a _getter and setter_ that changes depending on the handled type. Property getters and setters for .NET classes, indexer[] for `Dictionary<string, object>` or any other accessor for custom types.
-Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
-
-
-
 ## Configuration
+Members can be renamed, ignored, removed and custom code may be added to getters and setters, also they can hold [annotations]().
 
 ### Customize constructor
 Specify an expression used to build a new instance.
@@ -32,6 +25,17 @@ services.AddDbContext<MainDbContext>(cfg =>
 });
 ```
 
+# Members
+
+Members are variables associated with the complex type. They can be represented by propertes for .NET classes, key-value pairs for `Dictionary<string, object>`) or any other slot that can contain named values for custom types.
+
+## Accessors
+Members have _getter and setter_ in order to allow the mapper to read and write values. Different types have different ways to access its values, for example:
+
+- .NET Clr `class` has properties and the accessors are the getter and setter of the property
+- `Dictionary<string, object>` has entries and the accessor is the `indexer []` or the TryGetValue / Add methods.
+
+## Configuration
 
 ### Exclude members (Type)
 Ignore the specified members in all map operation for the any type combination.
