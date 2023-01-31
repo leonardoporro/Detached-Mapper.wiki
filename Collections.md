@@ -10,7 +10,7 @@ For collections of entities, a merge by key is performed. Target items are copie
 Collection members are often [associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations) so same configuration as references can be applied to it.
 
 #### Annotated configuration
-
+```csharp
 public class Invoice
 {
     public int Id { get; set; }
@@ -21,9 +21,10 @@ public class Invoice
     [Composition]
     public List<InvoiceRow> Rows { get; set; }
 }
+```
 
 #### Fluent configuration 
-
+```csharp
 optionsBuilder.UseMapping(profiles =>
 {
    profiles.Default(config =>
@@ -33,3 +34,4 @@ optionsBuilder.UseMapping(profiles =>
          .Member(i => i.Rows).Composition();
    });          
 });
+```
