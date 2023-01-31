@@ -8,7 +8,7 @@ For collections of entities, a merge by key is performed. Target items are copie
 
 ## Configuration
 There are no specific configuration for Collections. Working as members, they are often [associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations) so same configuration as references can be applied to it.
-Also configuration applied to any other member of a [Complex type](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes) also applies to a member of type Collection.
+Also configuration applied to any other member of a [complex type](https://github.com/leonardoporro/Detached-Mapper/wiki/Complexes) also applies to a member of type Collection.
 
 #### Annotated configuration
 ```csharp
