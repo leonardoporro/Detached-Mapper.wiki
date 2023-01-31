@@ -7,4 +7,29 @@ For collections of entities, a merge by key is performed. Target items are copie
 ![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Collections_Merge.png)
 
 ## Configuration
+Collection members are often [associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations) so same configuration as references can be applied to it.
 
+#### Annotated configuration
+
+public class Invoice
+{
+    public int Id { get; set; }
+
+    [Aggregation]
+    public List<Address> Addresses { get; set; }
+
+    [Composition]
+    public List<InvoiceRow> Rows { get; set; }
+}
+
+#### Fluent configuration 
+
+optionsBuilder.UseMapping(profiles =>
+{
+   profiles.Default(config =>
+   {
+      config.Type<Invoice>()
+         .Member(i => i.Addresses).Aggregation()
+         .Member(i => i.Rows).Composition();
+   });          
+});
