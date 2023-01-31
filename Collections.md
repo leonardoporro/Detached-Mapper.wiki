@@ -5,3 +5,6 @@ All collections are .NET Enumerables of other types but not all enumerables are 
 For collections of entities, a merge by key is performed. Target items are copied to an internal hashmap of Id -> Entity, then source is iterated and decision is performed based on whether the entity is present in both or only in source or target.
 
 ![Diagram](https://github.com/leonardoporro/Detached-Mapper/blob/main/docs/Collections_Merge.png)
+
+## Configuration
+
