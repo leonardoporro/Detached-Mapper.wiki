@@ -10,13 +10,22 @@ To achieve this, it is splitted in different nuget packages:
 EF part of the library uses [IDbContextOptionsExtensions](https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.infrastructure.idbcontextoptionsextension?view=efcore-7.0) to configure the DbContext internal services and add the mapper required services.
 
 ## Configuration
+Adding library mapper to DbContext services allows using Map/MapAsync extension methods to perform mapping operations.
 
-#### Using AddDbContext
+##### Using AddDbContext
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
     {
-        cfg.UseMapper(options => {
+        cfg.UseMapper(mapperOptions => {
             
         });
     });
+```
+
+##### Using OnConfiguring
+```csharp
+protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+        {
+            optionsBuilder.UseMapper(mapperOptions => { });
+        }
 ```
