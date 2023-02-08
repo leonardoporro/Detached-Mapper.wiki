@@ -35,3 +35,4 @@ public class MyDbContext : DbContext
 
 ## See next
 - [Profiles](https://github.com/leonardoporro/Detached-Mapper/wiki/Profiles)
+- [Foreign Keys](https://github.com/leonardoporro/Detached-Mapper/wiki/Foreign-Keys)
