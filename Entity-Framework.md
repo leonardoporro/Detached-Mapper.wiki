@@ -24,8 +24,14 @@ services.AddDbContext<MainDbContext>(cfg =>
 
 ##### Using OnConfiguring
 ```csharp
-protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+public class MyDbContext : DbContext
 {
-   optionsBuilder.UseMapper(mapperOptions => { });
+   protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+   {
+      optionsBuilder.UseMapper(mapperOptions => { });
+   }
 }
 ```
+
+## See next
+- [Profiles](https://github.com/leonardoporro/Detached-Mapper/wiki/Profiles)
