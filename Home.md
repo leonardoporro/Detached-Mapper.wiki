@@ -1,63 +1,17 @@
-## Install Nu-Get package
-```shell
-dotnet add package Detached.Mappers.EntityFramework
-```
+## Welcome 
+### and thanks for your interest in this small library!
 
-## Create your regular DbContext
-Or use an existing one, no changes to the DbContext class are needed.
-```cs
-public class TestDbContext : DbContext
-{
-    public DbSet<User> Users { get; set; }
-}
-```
-## Register and Configure
-The library requires the registration of some internal services in the DbContext. 
-On ASP.NET, this is usually configured in the DI container at the beggining (Startup.cs).
+After years of developing data applications using C# and relational databases I ran into the same issues over and over again:
 
-```cs
-public void ConfigureServices(IServiceCollection services)
-{
-    services.AddDbContext<MainDbContext>(cfg =>
-    {
-        ...
-        cfg.UseMapping();
-    });
-} 
-```
+- Attaching entities coming from web request to the DbContext
+- Performing partial updates, given that there is no _undefined_ value in C#.
+- Auto mapping tons of DTOs
 
-## Start mapping!
-```cs
-using Detached.Mappers.EntityFramework
+Tried different solutions such as:
+- [GraphDiff](https://github.com/zzzprojects/GraphDiff) which is great but doesn't work for .NET Core and it's performance can be improved
+- [AutoMapper](https://github.com/AutoMapper/AutoMapper) that doesn't handle ORMs very well and after version 9.0 where all mappings has to be defined before being used which trimmed most of my ideas.
 
-public class MyService
-{
-   readonly TestDbContext _dbContext;
+After that I decided to get the best of those tools and try to put them togheter in a library that maps any DTO directly to already attached entities.
+And this is the result, hope it works for your project!
 
-   public MyService(TestDbContext dbContext)
-   {
-       _dbContext = dbContext;
-   }
-
-   public async Task Execute()
-   {
-       User user1 = await _dbContext.MapAsync<User>(new UserDTO { Id = 1, Name = "newUser" } );
-
-       User user2 = await _dbContext.MapAsync<User>(new User { Id = 1, Name = "this User was mapped from an Entity" });
-		
-       User user3 = await _dbContext.MapAsync<User>(new UserDTO { Id = 2, Name = "this User was mapped from a DTO" });
-		
-       User user4 = await _dbContext.MapAsync<User>(new { Id = 3, Name = "this User was mapped from an Anonymous Type" });
-		
-       User user5 = await _dbContext.MapAsync<User>(new Dictionary<string, object> { { "Id", 4 }, { "Name", "this User was mapped from a Dictionary" });
-
-       await _dbContext.SaveChangesAsync();
-   }
-}
-
-```
-
-## See next
-- Check getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
-- [Mapping graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
-
+##### [Getting Started] with Detached.Mappers (https://github.com/leonardoporro/Detached-Mapper/wiki/Getting-Started)
