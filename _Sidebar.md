@@ -1,5 +1,4 @@
-- [Home](https://github.com/leonardoporro/Detached-Mapper/wiki)
-- [Getting Started](https://github.com/leonardoporro/Detached-Mapper/wiki/Getting-Started)
+- [Getting Started](https://github.com/leonardoporro/Detached-Mapper/wiki)
 - [Mapping Graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
   - [DTO to Entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-Entity))
   - [DTO to DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs-(DTO-to-DTO))
