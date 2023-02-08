@@ -1,5 +1,4 @@
-## Welcome 
-### and thanks for your interest in this small library!
+## Welcome, and thanks for your interest in this small library!
 
 After years of developing data applications using C# and relational databases I ran into the same issues over and over again:
 
