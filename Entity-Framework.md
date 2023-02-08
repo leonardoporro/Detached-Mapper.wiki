@@ -15,17 +15,17 @@ Adding library mapper to DbContext services allows using Map/MapAsync extension 
 ##### Using AddDbContext
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
-    {
-        cfg.UseMapper(mapperOptions => {
-            
-        });
-    });
+{
+   cfg.UseMapper(mapperOptions => {
+      ...
+   });
+});
 ```
 
 ##### Using OnConfiguring
 ```csharp
 protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        {
-            optionsBuilder.UseMapper(mapperOptions => { });
-        }
+{
+   optionsBuilder.UseMapper(mapperOptions => { });
+}
 ```
