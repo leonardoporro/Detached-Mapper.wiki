@@ -10,8 +10,8 @@
   - [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
   - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
 - [Associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations)
-- [Entity Framework]()
-  - [Foreign Keys]()
+- [Entity Framework](https://github.com/leonardoporro/Detached-Mapper/wiki/Entity-Framework)
+  - [Foreign Keys](https://github.com/leonardoporro/Detached-Mapper/wiki/Foreign-Keys)
 - Extensions
   - [Custom Types](https://github.com/leonardoporro/Detached-Mapper/wiki/Custom-Types)
   
