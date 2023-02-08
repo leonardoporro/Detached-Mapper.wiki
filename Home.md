@@ -2,9 +2,9 @@
 
 After years of developing data applications using C# and relational databases I ran into the same issues over and over again:
 
-- Attaching entities coming from web request to the DbContext
-- Performing partial updates, given that there is no _undefined_ value in C#.
-- Auto mapping tons of DTOs
+- **Disconnected entities**: Classes deserialized from http request are not tracked by the DbContext.
+- **Partial updates**: C# doesn't have the _undefined_ value, so null may be really null or not mapped.
+- **Mapping/auto-mapping**: DTOs needs to be mapped to entities leading to tons of manual effort or relying into mapping libraries.
 
 Tried different solutions such as:
 - [GraphDiff](https://github.com/zzzprojects/GraphDiff) which is great but doesn't work for .NET Core and it's performance can be improved
