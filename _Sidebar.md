@@ -16,7 +16,7 @@
   - [Profiles](https://github.com/leonardoporro/Detached-Mapper/wiki/Profiles)
   - [Foreign Keys](https://github.com/leonardoporro/Detached-Mapper/wiki/Foreign-Keys)
 - [Extensions](https://github.com/leonardoporro/Detached-Mapper/wiki/Extensions)
-  - [IType/ITypeFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/IType-ITypeFactory)
-  - [TypePair/ITypePairFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/TypePair-ITypePairFactory)
-  - [ITypeMapper/ITypeMapperFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/ITypeMapper-ITypeMapperFactory)
+  - [IType/ITypeFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/Types)
+  - [TypePair/ITypePairFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Pairs)
+  - [ITypeMapper/ITypeMapperFactory](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Mappers)
   
