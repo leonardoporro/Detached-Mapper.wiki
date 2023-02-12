@@ -72,7 +72,8 @@ services.AddDbContext<MainDbContext>(dbContextOptions =>
           profileOptions.Type<Invoice>()
                         .Member(i => i.InvoiceType).Aggregation()
                         .Member(i => i.Rows).Composition();
-   });          
+      });   
+   });         
 });
 ```
 
