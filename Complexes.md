@@ -95,7 +95,8 @@ services.AddDbContext<MainDbContext>(dbContextOptions =>
                        .Member(u => u.Id).FromValue(u => u.Key + "_id");
       });
    });
-});```
+});
+```
 
 ### Member source
 Map a member from anorher member (i.e.: map to a different member name).
