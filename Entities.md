@@ -24,9 +24,12 @@ services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
    ...
    dbContextOptions.UseMapping(mappingOptions => {
+
       mappingOptions.Default(profileOptions => {
+
           profileOptions.Type<Invoice>().Entity()
                         .Member(i => i.Id).Key();
+      });
    });
 });
 ```
