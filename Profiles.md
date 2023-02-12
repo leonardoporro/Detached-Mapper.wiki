@@ -50,5 +50,5 @@ UserDTO dto = new UserDTO { Id = 1, Name = "user name" };
 User newUser = dbContext.Map<User>(MappingProfiles.Update, dto);
 ```
 
-**If no key is provided, the default configuration is used, so that, in this example, no special mapping would be applied.**
+**IMPORTANT**: If no key is provided, the default configuration is used, so that, in this example, no special mapping would be applied.
  
