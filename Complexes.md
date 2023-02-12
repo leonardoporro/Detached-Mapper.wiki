@@ -15,11 +15,13 @@ Specify an expression used to build a new instance.
 ##### Fluent configuration
 
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
    ...
-   cfg.UseMapping(opts => {
-      opts.Type<Invoice>().Constructor(c => new Invoice(1));
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+          profileOptions.Type<Invoice>().Constructor(c => new Invoice(1));
+      });
    });
 });
 ```
@@ -53,11 +55,13 @@ public class TargetEntity
 
 ##### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
    ...
-   cfg.UseMapping(opts => {
-       opts.Type<TargetEntity>().Member(m => m.Text2).Exclude();
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+         profileOptions.Type<TargetEntity>().Member(m => m.Text2).Exclude();
+      });
    });
 });
 ```
@@ -68,11 +72,12 @@ Ignore the specified members in all map operations for the given type combinatio
 
 ##### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
-   ...
-   cfg.UseMapping(opts => {
-        config.Type<Invoice>().FromType<InvoiceDTO>().Member(m => m.InvoiceType).Exclude();
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+         profileOptions.Type<Invoice>().FromType<InvoiceDTO>().Member(m => m.InvoiceType).Exclude();
+      });
    });
 });
 ```
@@ -82,12 +87,13 @@ Map a member from an arbitrary expression, including one or more different membe
 
 ##### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
-   ...
-   cfg.UseMapping(opts => {
-        config.Type<User>().FromType<UserDTO>()
-               .Member(u => u.Id).FromValue(u => u.Key + "_id")
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+         profileOptions.Type<User>().FromType<UserDTO>()
+                       .Member(u => u.Id).FromValue(u => u.Key + "_id");
+      });
    });
 });```
 
@@ -96,12 +102,14 @@ Map a member from anorher member (i.e.: map to a different member name).
 
 ##### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
-   ...
-   cfg.UseMapping(opts => {
-        config.Type<User>().FromType<UserDTO>()
-               .Member(u => u.Id).FromMember(u => u.Key)
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+         profileOptions.Type<User>()
+                       .FromType<UserDTO>()
+                       .Member(u => u.Id).FromMember(u => u.Key);
+      });
    });
 });
 ```
@@ -112,23 +120,24 @@ Custom code can be executed when getting source values or setting target values 
 
 ##### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
-   ...
-   cfg.UseMapping(opts => {
-       opts.Type<TargetEntity>()
-           .Member(m => m.Value)
-           .Setter((@this, value, mapContext) =>
-               {
-                    @this.Value = value + 1;
-               });
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+         profileOptions.Type<TargetEntity>()
+                       .Member(m => m.Value)
+                       .Setter((@this, value, mapContext) =>
+                       {
+                          @this.Value = value + 1;
+                       });
 
-       opts.Type<SourceEntity>()
-           .Member(m => m.Value)
-           .Getter((@this, mapContext) =>
-              {
-                   return @this.Value + 1;
-              });
+          profileOptions.Type<SourceEntity>()
+                        .Member(m => m.Value)
+                        .Getter((@this, mapContext) =>
+                        {
+                           return @this.Value + 1;
+                         });
+      });
    });
 });
 ```
