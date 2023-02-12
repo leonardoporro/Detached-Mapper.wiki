@@ -34,6 +34,7 @@ services.AddDbContext<MainDbContext>(dbContextOptions =>
           profileOptions.Type<Invoice>()
                         .Member(i => i.Addresses).Aggregation()
                         .Member(i => i.Rows).Composition();
-   });          
+      });     
+   });     
 });
 ```
