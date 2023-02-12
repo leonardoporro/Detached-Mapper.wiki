@@ -20,12 +20,13 @@ public class Invoice
 
 #### Fluent configuration
 ```csharp
-services.AddDbContext<MainDbContext>(cfg =>
+services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
    ...
-   cfg.UseMapping(opts => {
-      opts.Type<Invoice>().Entity()
-          .Member(i => i.Id).Key();
+   dbContextOptions.UseMapping(mappingOptions => {
+      mappingOptions.Default(profileOptions => {
+          profileOptions.Type<Invoice>().Entity()
+                        .Member(i => i.Id).Key();
    });
 });
 ```
