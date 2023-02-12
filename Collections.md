@@ -30,7 +30,9 @@ services.AddDbContext<MainDbContext>(dbContextOptions =>
 {
    ...
    dbContextOptions.UseMapping(mappingOptions => {
+
       mappingOptions.Default(profileOptions => {
+
           profileOptions.Type<Invoice>()
                         .Member(i => i.Addresses).Aggregation()
                         .Member(i => i.Rows).Composition();
