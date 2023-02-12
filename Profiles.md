@@ -42,7 +42,7 @@ Use the overload of `Map/MapAsync` that takes the key as an argument
 
 ```csharp
 UserDTO dto = new UserDTO { Id = 1, Name = "user name" };
-User newUser = dbContext.Map<User>(MappingProfiles.Crearte, dto);
+User newUser = dbContext.Map<User>(MappingProfiles.Create, dto);
 ```
 
 ```csharp
