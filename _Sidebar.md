@@ -11,6 +11,7 @@
   - [DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs)
   - [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs)
 - [Associations](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations)
+- [Partial Updates](https://github.com/leonardoporro/Detached-Mapper/wiki/Partial-Updates)
 - [Entity Framework](https://github.com/leonardoporro/Detached-Mapper/wiki/Entity-Framework)
   - [Profiles](https://github.com/leonardoporro/Detached-Mapper/wiki/Profiles)
   - [Foreign Keys](https://github.com/leonardoporro/Detached-Mapper/wiki/Foreign-Keys)
