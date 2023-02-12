@@ -13,22 +13,24 @@ public enum MapperProfiles {
 Configure the mappings for each profile
 
 ```csharp
-.UseMapping(mapping =>
-   {
-      mapping.AddProfile(MappingProfiles.Create, cfg =>
+services.AddDbContext(opts => {
+   opts.UseMapping(mapping =>
       {
-         cfg.Type<User>()
-            .FromType<UserDTO>()
-            .Member(u => u.CreatedDate)
-            .FromValue((u, c) => (DateTime?)DateTime.Now);
-      });
+         mapping.AddProfile(MappingProfiles.Create, cfg =>
+         {
+            cfg.Type<User>()
+               .FromType<UserDTO>()
+               .Member(u => u.CreatedDate)
+               .FromValue((u, c) => (DateTime?)DateTime.Now);
+         });
 
-      mapping.AddProfile(MappingProfiles.Update, cfg =>
-      {
-         cfg.Type<User>()
-            .FromType<UserDTO>()
-            .Member(u => u.ModifiedDate)
-            .FromValue((u, c) => (DateTime?)DateTime.Now);
+         mapping.AddProfile(MappingProfiles.Update, cfg =>
+         {
+            cfg.Type<User>()
+               .FromType<UserDTO>()
+               .Member(u => u.ModifiedDate)
+               .FromValue((u, c) => (DateTime?)DateTime.Now);
+         });
       });
 });
 
