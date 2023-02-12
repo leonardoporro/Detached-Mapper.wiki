@@ -17,6 +17,10 @@ Adding library mapper to DbContext services allows using Map/MapAsync extension 
 services.AddDbContext<MainDbContext>(cfg =>
 {
    cfg.UseMapper(mapperOptions => {
+      
+      mapperOptions.Default(profileOptions => {
+
+      });
       ...
    });
 });
@@ -28,7 +32,12 @@ public class MyDbContext : DbContext
 {
    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
    {
-      optionsBuilder.UseMapper(mapperOptions => { });
+       optionsBuilder.UseMapper(mapperOptions => {
+      
+          mapperOptions.Default(profileOptions => {
+             ...
+          });
+        });
    }
 }
 ```
