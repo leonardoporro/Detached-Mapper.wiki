@@ -14,6 +14,6 @@
 - [Entity Framework](https://github.com/leonardoporro/Detached-Mapper/wiki/Entity-Framework)
   - [Profiles](https://github.com/leonardoporro/Detached-Mapper/wiki/Profiles)
   - [Foreign Keys](https://github.com/leonardoporro/Detached-Mapper/wiki/Foreign-Keys)
-- Extensions
+- [Extensions](https://github.com/leonardoporro/Detached-Mapper/wiki/Extensions)
   - [Custom Types](https://github.com/leonardoporro/Detached-Mapper/wiki/Custom-Types)
   
