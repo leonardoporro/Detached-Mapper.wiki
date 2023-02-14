@@ -1,0 +1,13 @@
+A foreign key is a property in the dependent entity that are used to store the principal key value for the related entity, so that is a pure database concept. 
+
+When an entity is materialized from a query to an in-memory object graph, the principal entity holds a reference to the dependant entity, i.e.: a memory pointing to the object. 
+After that, both the property referencing the dependant entity or the foreign key may be updated.
+Finally, when the `ChangeTracker` is refreshed, usually by calling `dbContext.SaveChanges()`, a complex operation is performed to synchornize references and foreing key values.
+
+This library doesn't support foreing key properties more than for copying values from DTOs when performing mapping operations (doesn't apply any special logic between FK and Navigation property, it just delegate this to EntityFramework).
+
+While MS documentation about [foreing keys](https://learn.microsoft.com/en-us/ef/core/modeling/relationships?tabs=fluent-api%2Cfluent-api-simple-key%2Csimple-key#no-foreign-key-property) recommends to explicitly define foreing key properties, it works perfectly by letting EF to handle it and adding explicit FKs increses the size and complexity of the entity models by exposing FKs that can also be incorrectly set and lead to issues.
+
+
+
+
