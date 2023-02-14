@@ -1,6 +1,6 @@
 A foreign key is a property in the dependent entity that are used to store the principal key value for the related entity, so that is a pure database concept. 
 
-When an entity is materialized from a query to an in-memory object graph, the principal entity holds a reference to the dependant entity, i.e.: a memory pointing to the object. 
+When an entity is materialized from a query to an in-memory object graph, the principal entity holds a reference to the dependant entity, (i.e.: a Navigation Property). 
 After that, both the property referencing the dependant entity or the foreign key may be updated.
 Finally, when the `ChangeTracker` is refreshed, usually by calling `dbContext.SaveChanges()`, a complex operation is performed to synchornize references and foreing key values.
 
