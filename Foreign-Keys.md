@@ -9,6 +9,14 @@ This library doesn't support foreing key properties more than for copying values
 While MS documentation about [foreing keys](https://learn.microsoft.com/en-us/ef/core/modeling/relationships?tabs=fluent-api%2Cfluent-api-simple-key%2Csimple-key#no-foreign-key-property) recommends to explicitly define foreing key properties, it  _**works perfectly by letting EF to handle it**_
 Adding explicit FKs increses the size and complexity of the entity models by exposing FKs that can also be incorrectly set and lead to issues.
 
+## Working without explicit FKs
+
+#### Update relationship
+
+
+
+#### Query relationship
+
 
 
 
