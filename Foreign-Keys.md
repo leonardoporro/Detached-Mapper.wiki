@@ -7,8 +7,7 @@ Finally, when the `ChangeTracker` is refreshed, usually by calling `dbContext.Sa
 This library doesn't support foreing key properties more than for copying values from DTOs when performing mapping operations (doesn't apply any special logic between FK and Navigation property, it just delegate this to EntityFramework).
 
 While MS documentation about [foreing keys](https://learn.microsoft.com/en-us/ef/core/modeling/relationships?tabs=fluent-api%2Cfluent-api-simple-key%2Csimple-key#no-foreign-key-property) recommends to explicitly define foreing key properties, it  _**works perfectly by letting EF to handle it**_
-***
- and adding explicit FKs increses the size and complexity of the entity models by exposing FKs that can also be incorrectly set and lead to issues.
+Adding explicit FKs increses the size and complexity of the entity models by exposing FKs that can also be incorrectly set and lead to issues.
 
 
 
