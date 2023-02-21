@@ -12,6 +12,7 @@ Adding explicit FKs increses the size and complexity of the entity models by exp
 ## Working without explicit FKs
 Given two entities Invoice and InvoiceType, the association between them can be created and queried without the need of an specific FK property.
 In the example, Invoice is a new entity and InvoiceType was already saved as ```{ Id: 1, Name: "Type A" }```.
+(This is how Detached.Mappers works behind the scenes)
 
 #### Create relationship by getting the dependant from a query
 Using FindAsync(), FirstOrDefault(), etc. a tracked dependent entity can be obtained, and the association is created by setting the related entity property to the dependent entity.
@@ -61,3 +62,9 @@ If an Invoice needs to be filtered by InvoiceType without an specific FK, the fu
 ```csharp
 await dbContext.Invoices.Where(i => i.InvoiceType.Id == 1).FirstOrDefaultAsync();
 ```
+## See next
+- Foreign Keys on [dotnetfiddle.net](https://dotnetfiddle.net/MCVofX)
+
+
+
+
