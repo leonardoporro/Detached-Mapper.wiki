@@ -11,12 +11,44 @@ Adding explicit FKs increses the size and complexity of the entity models by exp
 
 ## Working without explicit FKs
 
-#### Update relationship
+#### Update relationship by getting the dependant with a query
+```csharp 
+Invoice invoice = new Invoice();
+InvoiceType invoiceType = await dbContext.FindAsync<InvoiceType>(1);
+            
+invoice.InvoiceType = invoiceType;
+dbContext.Invoices.Add(invoice);
 
+await dbContext.SaveChangesAsync();
+```
+
+#### Update relationship, no queries needed
+```csharp
+Invoice invoice = new Invoice();
+InvoiceType invoiceType = new InvoiceType { Id = 1 };
+           
+invoice.InvoiceType = invoiceType;
+ 
+dbContext.Entry(invoice).State = EntityState.Added;
+dbContext.Entry(invoice.InvoiceType).State = EntityState.Unchanged;
+
+await dbContext.SaveChangesAsync();
+```
+
+```csharp
+Invoice invoice = new Invoice
+{
+   InvoiceType = new InvoiceType { Id = 1 } // Set Id to the value of existing InvoiceType.
+};
+
+dbContext.Entry(invoice).State = EntityState.Added;
+dbContext.Entry(invoice.InvoiceType).State = EntityState.Unchanged;
+
+await dbContext.SaveChangesAsync();
+```
 
 
 #### Query relationship
+```csharp
 
-
-
-
+```
