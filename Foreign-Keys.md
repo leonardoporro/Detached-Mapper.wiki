@@ -10,6 +10,8 @@ While MS documentation about [foreing keys](https://learn.microsoft.com/en-us/ef
 Adding explicit FKs increses the size and complexity of the entity models by exposing FKs that can also be incorrectly set and lead to issues.
 
 ## Working without explicit FKs
+Given two entities Invoice and InvoiceType, the association between them can be created and queried without the need of an specific FK property.
+In the example, Invoice is a new entity and InvoiceType was already saved as ```json { Id: 1, Name: "Type A" }```.
 
 #### Update relationship by getting the dependant with a query
 ```csharp 
