@@ -58,6 +58,6 @@ public class MyService
 ```
 
 ## See next
-- Check getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
+- Getting started on [dotnetfiddle.net](https://dotnetfiddle.net/tiEm2C) 
 - [Mapping graphs](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapping-Graphs)
 
