@@ -11,9 +11,11 @@ Adding explicit FKs increses the size and complexity of the entity models by exp
 
 ## Working without explicit FKs
 Given two entities Invoice and InvoiceType, the association between them can be created and queried without the need of an specific FK property.
-In the example, Invoice is a new entity and InvoiceType was already saved as ```javascript { Id: 1, Name: "Type A" }```.
+In the example, Invoice is a new entity and InvoiceType was already saved as ```{ Id: 1, Name: "Type A" }```.
 
-#### Update relationship by getting the dependant with a query
+#### Create relationship by getting the dependant from a query
+Using FindAsync(), FirstOrDefault(), etc. a tracked dependent entity can be obtained, and the association is created by setting the related entity property to the dependent entity.
+
 ```csharp 
 Invoice invoice = new Invoice();
 InvoiceType invoiceType = await dbContext.FindAsync<InvoiceType>(1);
@@ -24,7 +26,10 @@ dbContext.Invoices.Add(invoice);
 await dbContext.SaveChangesAsync();
 ```
 
-#### Update relationship, no queries needed
+#### Create relationship, no queries needed
+In order to avoid unnecessary queries, a dependent entity with only id value can be created and marked as unchanged, so that, EF will assume that it was loaded from the DB.
+The association is created in the same way, by setting the related entity property to the dependent entity.
+
 ```csharp
 Invoice invoice = new Invoice();
 InvoiceType invoiceType = new InvoiceType { Id = 1 };
@@ -49,8 +54,10 @@ dbContext.Entry(invoice.InvoiceType).State = EntityState.Unchanged;
 await dbContext.SaveChangesAsync();
 ```
 
+#### Filter/query the relationship
+If an Invoice needs to be filtered by InvoiceType without an specific FK, the full navigation path can be used. 
+(Don't worry, InvoiceType won't throw NullReferenceException as it is an expression tree that will be translated to SQL later).
 
-#### Query relationship
 ```csharp
-
+await dbContext.Invoices.Where(i => i.InvoiceType.Id == 1).FirstOrDefaultAsync();
 ```
