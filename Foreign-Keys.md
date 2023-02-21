@@ -11,7 +11,7 @@ Adding explicit FKs increses the size and complexity of the entity models by exp
 
 ## Working without explicit FKs
 Given two entities Invoice and InvoiceType, the association between them can be created and queried without the need of an specific FK property.
-In the example, Invoice is a new entity and InvoiceType was already saved as ```js { Id: 1, Name: "Type A" }```.
+In the example, Invoice is a new entity and InvoiceType was already saved as ```javascript { Id: 1, Name: "Type A" }```.
 
 #### Update relationship by getting the dependant with a query
 ```csharp 
