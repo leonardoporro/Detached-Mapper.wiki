@@ -9,13 +9,13 @@ Drawback of using nullables is that the value may not be optional in the databas
 For relationships, null means removing the reference, even deleting the child entity if cascade is set. So using null as undefined is not an option.
 Here we want to analyze some alternatives.
 
-## DTOs with only the fields that will be updated
+## Specific DTOs
 
 
-## IPatch interface and Patch library
+## IPatch & Patch Library
 
 
-## Optional<> (HotChocolate only)
+## Optional<> (HotChocolate)
 
 
 
