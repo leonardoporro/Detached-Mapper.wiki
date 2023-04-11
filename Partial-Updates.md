@@ -15,6 +15,7 @@ Here we want to analyze some solutions to the undefined value problem.
 ## Specific DTOs
 This library was created with the goal of have as many DTOs as needed without having to worry about mapping them to entities.
 Stop using [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities-as-DTOs) and define a DTO adding only the fields that are going to be updated may help reducing the undefined value problem.
+
 An issue here is that it doesn't solve the problem of optional properties, that may be send or not in the request.
 
 ## IPatch & Patch Library
