@@ -1,4 +1,4 @@
-Unlike JavaScript, C# does not have an `undefined` value, so that, when deserializing, the values that are not present in source Json are set to default().
+Unlike JavaScript, C# does not have an `undefined` value, so that, when deserializing, the values that are not present in source Json, they are set to default().
 
 **That could be a problem if default is a valid value for the business logic!**
 
