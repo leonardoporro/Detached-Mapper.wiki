@@ -31,7 +31,7 @@ By integrating this converter to ASP.NET Mvc serializer, an IPatch version of th
 
 [This sample API](https://github.com/leonardoporro/Detached-PatchTypes/blob/main/sample/Detached.PatchTypes.SampleRestApi/Controllers/SampleController.cs) shows how a request body is deserialized as an IPatch proxy class and its properties can be check for undefined values.
 
-**NOTE: When using the serializer or the patch factory, properties must be marked as virtual **.
+** NOTE: When using the serializer or the patch factory, properties must be marked as virtual **.
 
 ## Optional<> (HotChocolate)
 (In progress...)
