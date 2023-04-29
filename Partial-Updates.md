@@ -19,9 +19,19 @@ Stop using [Entities as DTOs](https://github.com/leonardoporro/Detached-Mapper/w
 An issue here is that it doesn't solve the problem of optional properties, that may be send or not in the request.
 
 ## IPatch & Patch Library
+`IPatch` interface defines the `IsSet(propName)` method which is a dirty check automatically evaluated by the mapper.
+When a mapping type implements IPatch, the mapper will call `IsSet()` for each property name before attempt to map the property.
 
+Manually implementing `IPatch `on each [DTO](https://github.com/leonardoporro/Detached-Mapper/wiki/DTOs) is tedious and adds a lot of boilerplate to the models, so that the [PatchTypes](https://github.com/leonardoporro/Detached-PatchTypes) library provides a proxy builder that can create a new type derived from your model and automatically implement `IPatch`.
+
+There is also a `JsonConverter` that can be added to a `JsonSerializer` for automatically create proxy types instead of original types when deserializing json, so that, the existing properties in Json will be tracked as `IsSet = true`, while the omited ones will be set as `false`.
+By integrating this converter to ASP.NET Mvc serializer, an IPatch version of the request body can be obtained and directly mapped to entities.
+
+[This test](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/POCO/Complex/PatchTests.cs) shows an example of an `IPatch` mapping operation.
+
+**NOTE: When using the serializer or the patch factory, properties must be marked as virtual **.
 
 ## Optional<> (HotChocolate)
-
+(In progress...)
 
 
