@@ -33,7 +33,7 @@ By integrating this converter to ASP.NET Mvc serializer, an IPatch version of th
 
 **NOTE: When using the serializer or the patch factory, properties must be marked as virtual.**
 
-## Optional<T> (HotChocolate)
+## Optional&lt;T&gt; (HotChocolate)
 (In progress...)
 
 
