@@ -33,7 +33,25 @@ By integrating this converter to ASP.NET Mvc serializer, an IPatch version of th
 
 **NOTE: When using the serializer or the patch factory, properties must be marked as virtual.**
 
-## Optional&lt;T&gt; (HotChocolate)
-(In progress...)
+## Optional&lt;T&gt; (HotChocolate only)
+[HotChocolate](https://chillicream.com/docs/hotchocolate) is a framework that provides GraphQL servers, clients and tools for the .NET ecosystem.
+This library defines a type called `Optional<T>`, that is a kind of nullable but works for reference values too.
+
+In order to support Optionals, install `Detached.Mappers.HotChocolate` nuget package and add `WithHotChocolate()` to the mapper initialization:
+
+```csharp
+services.AddDbContext<MainDbContext>(cfg =>
+{
+   cfg.UseMapper(mapperOptions => {
+      
+      mapperOptions.Default(profileOptions => {
+         profileOptions.WithHotChocolate();
+      });
+      ...
+   });
+});
+```
+
+Big thanks to [furier](https://github.com/furier) for the original idea and the first implementation.
 
 
