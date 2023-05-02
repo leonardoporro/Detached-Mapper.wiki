@@ -1,4 +1,4 @@
-This library was build to be adapted to any project needs and extended to any ORM or product. If out-of-the-box behavior + configuration is not enough,there are other options. 
+This library was build to be adapted to any project needs and extended to any ORM or product. If out-of-the-box behavior + configuration is not enough, there are other options. 
 
 However, a deeper knowledge of the architecture of the library is needed. 
 
