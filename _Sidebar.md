@@ -19,4 +19,4 @@
   - [Types](https://github.com/leonardoporro/Detached-Mapper/wiki/Types)
   - [Type Pairs](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Pairs)
   - [Type Mappers](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Mappers)
-- [Change List](https://github.com/leonardoporro/Detached-Mapper/wiki/Changes)
+- [Change List](https://github.com/leonardoporro/Detached-Mapper/wiki/Changes-&-Breaking-Changes)
