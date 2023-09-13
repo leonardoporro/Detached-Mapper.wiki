@@ -35,3 +35,8 @@ public class InvoiceRow
     });
 });
 ```
+### Parent mapping
+When a member is marked as `[Parent]` instead of tring to get the value from the source object, the mapper uses [MapContext]() to look for a previous instance of the target object, already mapped.
+
+A working integration test can be checked [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.Tests/Entity/ParentReferenceTests.cs). And [here](https://github.com/leonardoporro/Detached-Mapper/blob/670ccf86cd4b4d05117e887172062eaa1189f1b8/src/Detached.Mappers/TypeMappers/ExpressionBuilder.cs#L123=) is the point in source code where it is implemented.
+
