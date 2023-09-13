@@ -1,4 +1,5 @@
 Sometimes an [associated](https://github.com/leonardoporro/Detached-Mapper/wiki/Associations) [entity](https://github.com/leonardoporro/Detached-Mapper/wiki/Entities) also contains an association to the root entity which creates a circular dependency (i.e.: a graph that is not a tree).
+
 In order to avoid stack overflows and errors when handling this case, the property pointing to the root entity must be marked as parent, by using the [Parent] attribute or .Parent() fluent configuration.
 
 ```csharp
@@ -25,4 +26,12 @@ public class InvoiceRow
 
    public double PricePerItem { get; set; }
 }
+```
+
+```csharp
+.UseMapper(profileOptions => {
+    profileOptions .Default(mapperOptions => {
+      mapperOptions.Type<InvoiceRow>().Member(i => i.Invoice).Parent();
+    });
+});
 ```
