@@ -1,5 +1,5 @@
 EntityFramework dropped self-tracking objects long ago, and replaced it by the [ChangeTracker](https://learn.microsoft.com/en-us/ef/core/change-tracking/).
-Change tracking allows to use plain and clean entities (POCO) which doesn't need to inherit from a specific entity base class or define anything related to the underlying database.
+Change tracking allows to use plain and clean entities (POCO) which doesn't need to inherit from a specific base class or define anything related to the underlying database.
 
 This often leads devs into trying to use DB entities everywhere in the application, from the frontend to the data access layer, avoiding the tedious task of creating DTOs and doing the mapping.
 
