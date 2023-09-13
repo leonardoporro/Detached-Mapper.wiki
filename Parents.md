@@ -2,6 +2,7 @@ Sometimes an [associated](https://github.com/leonardoporro/Detached-Mapper/wiki/
 
 In order to avoid stack overflows and errors when handling this case, the property pointing to the root entity must be marked as parent, by using the `[Parent]` attribute or `.Parent()` fluent configuration.
 
+### Annotated configuration
 ```csharp
 public class Invoice
 {
@@ -27,6 +28,8 @@ public class InvoiceRow
    public double PricePerItem { get; set; }
 }
 ```
+
+### Fluent configuration
 
 ```csharp
 .UseMapper(profileOptions => {
