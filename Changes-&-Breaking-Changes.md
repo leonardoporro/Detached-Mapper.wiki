@@ -1,4 +1,8 @@
-Make sure to take a look and feel free to open an issue if you don't agree with the change.
+Make sure to take a look, and feel free to open an issue if you don't agree with the change.
+
+### 8.0.0 
+* Multiframework: 6, 7 & 8 supported
+* New CI/CD using Github actions
 
 ### 8.0.0 (preview)
 * Dropped support for netstandard. All the target frameworks are now "net8.0".
