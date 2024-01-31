@@ -5,6 +5,7 @@ The mapper starts with two instances Source and Target (or an instance and a typ
 
 ##### IType
 When mapping, getting a value from a class `source.myProp` is not the same as getting it from a dictionary `source["myProp"]`, or any other way of representign an object.
+
 `[IType](https://github.com/leonardoporro/Detached-Mapper/wiki/Types)` is an abstraction that provides constructor, member getter and setter, and also stores mapping metadata ([Annotations]()) for mapping customization.
 
 IType is created by one of the `ITypeFactory` instances registered in `MapperOptions`. Is usually called "type" in the code while the original type is refered as "Clr Type" (clrType).
