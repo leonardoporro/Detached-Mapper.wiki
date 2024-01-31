@@ -1,6 +1,6 @@
 Make sure to take a look, and feel free to open an issue if you don't agree with the change.
 
-### 8.0.3
+### 8.0.4
 * UseDetached (deprecated) was removed in favor of UseMapper (breaking change!)
 * MapperOptions.Configure (deprecated) was removed in favor of MapperOptions.Type (breaking change!)
 * EntityMapperOptionsBuilder was removed and EntityMapperOptions is being used directly now (breaking change!)
