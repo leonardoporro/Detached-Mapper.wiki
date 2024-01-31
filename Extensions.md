@@ -18,8 +18,7 @@ A `TypePair` is the configuration and metadata for a mapping operation between t
 ##### ITypeMapper
 `ITypeMapperFactory` instances registered in `MapperOptions` construct an [`ITypeMapper`](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Mappers) instance from the given `TypePair`.
 
-Factories have the chance of examining the `TypePair` instance for different Source and Target types and Annotations using the `CanCreate` method and 
-the first one that returns true will be responsible of creating an ITypeMapper.
+Factories have the chance of examining the `TypePair` instances and check different Source and Target types and Annotations using the `CanCreate` method. The first factory that returns `true` will be responsible of creating an `ITypeMapper`.
 
 There are 3 general groups of object types for the mapper: [Primitive, Complex and Collection](https://github.com/leonardoporro/Detached-Mapper/wiki/Mapper-Types), dependign on the type, `ITypeMapperFactory` should also take care of nested `ITypeMapper` instances. 
 For example, Complex needs a different `ITypeMapper` for each member and Collection needs an `ITypeMapper` to apply to each items.
