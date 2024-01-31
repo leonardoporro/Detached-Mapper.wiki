@@ -12,10 +12,12 @@ IType is created by one of the `ITypeFactory` instances registered in `MapperOpt
 
 ##### TypePair
 Source and Target ITypes are send as parameters to the `ITypePairFactory` registered in `MapperOptions` to construct a [`TypePair`](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Pairs) with a list of `TypePairMember`.
+
 A `TypePair` is the configuration and metadata for a mapping operation between two specific types. 
 
 ##### ITypeMapper
-`ITypeMapperFactory` instances registered in `MapperOptions` constructs an `[ITypeMapper](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Mappers)` instance from the given `TypePair`.
+`ITypeMapperFactory` instances registered in `MapperOptions` constructs an [`ITypeMapper`](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Mappers) instance from the given `TypePair`.
+
 Factories have the chance of examining the `TypePair` instance for different Source and Target types and Annotations using the `CanCreate` method and 
 the first one that returns true will be responsible of creating an ITypeMapper.
 
