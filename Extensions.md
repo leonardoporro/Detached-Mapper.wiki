@@ -11,7 +11,7 @@ When mapping, getting a value from a class `source.myProp` is not the same as ge
 IType is created by one of the `ITypeFactory` instances registered in `MapperOptions`. Is usually called "type" in the code while the original type is refered as "Clr Type" (clrType).
 
 ##### TypePair
-Source and Target ITypes are send as parameters to the `ITypePairFactory` registered in `MapperOptions` to construct a `[TypePair](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Pairs)` with a list of `TypePairMember`.
+Source and Target ITypes are send as parameters to the `ITypePairFactory` registered in `MapperOptions` to construct a [`TypePair`](https://github.com/leonardoporro/Detached-Mapper/wiki/Type-Pairs) with a list of `TypePairMember`.
 A `TypePair` is the configuration and metadata for a mapping operation between two specific types. 
 
 ##### ITypeMapper
