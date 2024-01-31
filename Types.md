@@ -19,11 +19,11 @@ Some types have underlaying types, such as `IEnumerable` has elements or `Nullab
 This property is useful to store that underlying type.
 
 ### MemberNames
-For Complexes only, the names of the members defined by this type. Some types define static members while others may have dynamic ones, so that, member names and `GetMember()` were splittend in two functions.
-In a mapping operation, the mapper requires that at least 1 type provide static members.
+For Complexes only, the names of the members defined by this type. Some types define static members while others may have dynamic ones, so that, member names and `GetMember()` are two different functions, so that `GetMember()` allows to compute dynamic members.
+In a mapping operation, the mapper requires that at least 1 type to provide static members. There is no dynamic to dynamic implemented yet.
 
 ### GetMember
-Returns an `ITypeMember` implementation with metadata about a static or virtual member. 
+Returns an `ITypeMember` implementation with metadata about a static or virtual member for the given member name.
 
 ### BuildNewExpression
 Returns an [Expression](https://learn.microsoft.com/es-es/dotnet/api/system.linq.expressions.expression?view=net-7.0) that once compiled, it is used to create a new instance of the type. 
@@ -36,18 +36,31 @@ Complexes have members, a member can be static such as the Property of a CLR Typ
 [JsonObjectMemberOptions.cs](https://github.com/leonardoporro/Detached-Mapper/blob/main/src/Detached.Mappers.Json/TypeOptions/JsonObjectMemberOptions.cs) from `Detached.Mappers.Json` package is a good example of a member implementation.
 
 ### Name
+Gets the name of the member, usually, PropertyInfo.Name name for class members and the same name provided in GetMember for dynamic members.
 
 ### ClrType
+Gets the member type. Usually `PropertyInfo.PropertyType` for class members and some other static type or `Object` for dynamic members.
 
 ### CanRead
+Whether the member has a getter.
 
 ### CanWrite
+Whether the member has a setter.
 
 ### CanTryGet
+If the member has a `TryGetValue()` method, such as `Dictionary`, the mapper will use it to get the value to be mapped. 
+And if `TryGetValue()` returns false, no value will be set.
+This is useful to represent the 'undefined' state from json.
 
 ### BuildGetExpression
-
-### BuildTryGetExpression
+This method should take an expression containing an instance of an object and build the expression to get the member from it.
+For example, it may take an expression of type `User` and build `User.Name`.
+Or it may take an expression of type `Dictionary<string, object>` and build User["Name"];
 
 ### BuildSetExpression
+This method should take an expression containing an instance of an object and build the expression to set the value of the member.
+For example, it may take an expression of type `User` and build `User.Name = value`.
+Or it may take an expression of type `Dictionary<string, object>` and build User["Name"] = value;
 
+### BuildTryGetExpression
+For types supporting `TryGetValue()`, like `Dictionary`, this method should return a method call with the same signature that TryGetValue but not necessarily with that name.
