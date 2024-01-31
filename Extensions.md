@@ -28,6 +28,8 @@ Annotations are used by the mapper to determine if the TypePair can be mapped an
 ## Mapping a new thing
 
 Mapper already handles common clr types, dictionaries and Json objects, but if you need to add a new one, such as, for example, Xml nodes, a new IType is needed to define how a member is get from an Xml object, or a value from an Xml element.
+
 Additionally, one or more ITypeMappers will be needed to handle special cases, but usually the built-in ones work.
+
 Take a look at [Json mapper](https://github.com/leonardoporro/Detached-Mapper/tree/main/src/Detached.Mappers.Json) to see how mapping from Json nodes to entities was implemented.
 
