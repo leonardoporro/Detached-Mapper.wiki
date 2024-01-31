@@ -1,5 +1,32 @@
 Make sure to take a look, and feel free to open an issue if you don't agree with the change.
 
+### 8.0.3
+* UseDetached (deprecated) was removed in favor of UseMapper (breaking change!)
+* MapperOptions.Configure (deprecated) was removed in favor of MapperOptions.Type (breaking change!)
+* EntityMapperOptionsBuilder was removed and EntityMapperOptions is being used directly now (breaking change!)
+* Conventions now are being applied after the type is configured (may break some unknown scenario?)
+* Annotations refactored to be easier to handle.
+* Tests renaming and tidy up.
+* Unified mapper cache and merged two GetOrAdd to one (internal, may break if you hacked it?)
+* New UseMapper signature that receives EntityMapperOptions instead of Action<EntityMapperOptions>.
+* IPropertyNameConvention changed to IMemberNameConvention (breaking change!)
+
+[New features]
+* Map foreign keys to the primary key of the associated entity. Check [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.EntityFramework.Tests/ForeignKeyTests.cs).
+
+* UseMapper overload with a single EntityMapperOptions instead of a delegate.
+
+* Default() is not needed anymore since EntityMapperOptions now inherits from MapperOptions. It will be deprecated and deleted at some point.
+
+* IMemberNameConvention allows to add multiple named conventions, the first one in returning a name, wins.
+Adding CamelCaseMemberNameConvention to MapperOptions allows to map sources in camel case to targets in pascal case, but if 
+you don't remove DefaultMemberNameConvention, it gets applied after, which leads to a kind of ignore-case.
+
+TODO for next version:
+- Documentation for Foreign Key Mapping.
+- Clone MapperOptions (so profiles can start from a copy of Default)
+- New Annotations ([MapTo], [MapFrom], [DiscriminatorName] and [DiscriminatorValue])
+
 ### 8.0.0 
 * Multiframework: 6, 7 & 8 supported
 * New CI/CD using Github actions
