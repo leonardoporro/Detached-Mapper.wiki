@@ -1,4 +1,12 @@
 Make sure to take a look, and feel free to open an issue if you don't agree with the change.
+### 8.0.5
+- New Annotations ([MapTo], [MapFrom], [DiscriminatorName] and [DiscriminatorValue])
+- Fixed an old debt with a test
+- Tidy up more tests and test names 
+
+TODO for next version:
+- Documentation for Foreign Key Mapping.
+- Clone MapperOptions (so profiles can start from a copy of Default)
 
 ### 8.0.4
 * UseDetached (deprecated) was removed in favor of UseMapper (breaking change!)
@@ -21,12 +29,7 @@ Make sure to take a look, and feel free to open an issue if you don't agree with
 * IMemberNameConvention allows to add multiple named conventions, the first one in returning a name, wins.
 Adding CamelCaseMemberNameConvention to MapperOptions allows to map sources in camel case to targets in pascal case, but if 
 you don't remove DefaultMemberNameConvention, it gets applied after, which leads to a kind of ignore-case.
-
-TODO for next version:
-- Documentation for Foreign Key Mapping.
-- Clone MapperOptions (so profiles can start from a copy of Default)
-- New Annotations ([MapTo], [MapFrom], [DiscriminatorName] and [DiscriminatorValue])
-
+ 
 ### 8.0.0 
 * Multiframework: 6, 7 & 8 supported
 * New CI/CD using Github actions
