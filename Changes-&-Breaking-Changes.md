@@ -1,12 +1,16 @@
 Make sure to take a look, and feel free to open an issue if you don't agree with the change.
-### 8.0.5
-- New Annotations ([MapTo], [MapFrom], [DiscriminatorName] and [DiscriminatorValue])
-- Fixed an old debt with a test
-- Tidy up more tests and test names 
+
+### 8.0.6
+* Map many objects at the same time, load them all in a single query.
 
 TODO for next version:
 - Documentation for Foreign Key Mapping.
 - Clone MapperOptions (so profiles can start from a copy of Default)
+
+### 8.0.5
+- New Annotations ([MapTo], [MapFrom], [DiscriminatorName] and [DiscriminatorValue])
+- Fixed an old debt with a test
+- Tidy up more tests and test names 
 
 ### 8.0.4
 * UseDetached (deprecated) was removed in favor of UseMapper (breaking change!)
