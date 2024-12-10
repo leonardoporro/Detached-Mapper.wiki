@@ -1,5 +1,12 @@
 Make sure to take a look, and feel free to open an issue if you don't agree with the change.
 
+### 9.0.0
+* Version 9 is out!
+* Added modular model and mapping configuration from service provider [here](https://github.com/leonardoporro/Detached-Mapper/blob/9d1497583f6d2849d80d5796a2ce895be39abce6/test/Detached.Mappers.EntityFramework.Tests/Configuration/ConfigureFromServicesTests.cs#L14) and [here](https://github.com/leonardoporro/Detached-Mapper/blob/9d1497583f6d2849d80d5796a2ce895be39abce6/test/Detached.Models.EntityFramework.Tests/ConfigureModelTests.cs#L10).
+[Breaking Changes]
+* MapperOptionsBuilder and EntityMapperOptionsBuilder were added to standarize and improve the code. This may break some usings and ConfigureMapper method in DbContext (if you use that old way of configuring).
+* Various internal namespace fixes, it may break some "using" if the library was hacked (not used in the traditional way).
+
 ### 8.0.6
 * Map many objects at the same time, load them all in a single query.
 
