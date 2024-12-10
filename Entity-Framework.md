@@ -16,7 +16,7 @@ Adding library mapper to DbContext services allows using Map/MapAsync extension 
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
 {
-   cfg.UseMapper(mapperOptions => {
+   cfg.UseMapping(mapperOptions => {
       
       mapperOptions.Default(profileOptions => {
 
@@ -32,7 +32,7 @@ public class MyDbContext : DbContext
 {
    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
    {
-       optionsBuilder.UseMapper(mapperOptions => {
+       optionsBuilder.UseMapping(mapperOptions => {
       
           mapperOptions.Default(profileOptions => {
              ...

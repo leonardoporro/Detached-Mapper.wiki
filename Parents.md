@@ -32,7 +32,7 @@ public class InvoiceRow
 ### Fluent configuration
 
 ```csharp
-.UseMapper(profileOptions => {
+.UseMapping(profileOptions => {
     profileOptions .Default(mapperOptions => {
       mapperOptions.Type<InvoiceRow>().Member(i => i.Invoice).Parent();
     });

@@ -13,20 +13,20 @@ TODO for next version:
 - Tidy up more tests and test names 
 
 ### 8.0.4
-* UseDetached (deprecated) was removed in favor of UseMapper (breaking change!)
+* UseDetached (deprecated) was removed in favor of UseMapping (breaking change!)
 * MapperOptions.Configure (deprecated) was removed in favor of MapperOptions.Type (breaking change!)
 * EntityMapperOptionsBuilder was removed and EntityMapperOptions is being used directly now (breaking change!)
 * Conventions now are being applied after the type is configured (may break some unknown scenario?)
 * Annotations refactored to be easier to handle.
 * Tests renaming and tidy up.
 * Unified mapper cache and merged two GetOrAdd to one (internal, may break if you hacked it?)
-* New UseMapper signature that receives EntityMapperOptions instead of Action<EntityMapperOptions>.
+* New UseMapping signature that receives EntityMapperOptions instead of Action<EntityMapperOptions>.
 * IPropertyNameConvention changed to IMemberNameConvention (breaking change!)
 
 [New features]
 * Map foreign keys to the primary key of the associated entity. Check [here](https://github.com/leonardoporro/Detached-Mapper/blob/main/test/Detached.Mappers.EntityFramework.Tests/ForeignKeyTests.cs).
 
-* UseMapper overload with a single EntityMapperOptions instead of a delegate.
+* UseMapping overload with a single EntityMapperOptions instead of a delegate.
 
 * Default() is not needed anymore since EntityMapperOptions now inherits from MapperOptions. It will be deprecated and deleted at some point.
 
@@ -49,7 +49,7 @@ Breaking changes! Only if you customized internal components. Otherwise it shoul
 * Added new concept: Bind. It is a mapping as a single expression created specially for Projections. Now Projections has features similar to Mapping, like inheritance and property renaming. The idea is to fix some bugs and extend it even more. 
 
 ### 7.1.6
-* UseDetached() marked as obsolete. Please use UseMapper() instead.
+* UseDetached() marked as obsolete. Please use UseMapping() instead.
 * Internal EF classes renamed: e.g. EFMapper is now EntityMapper. That might break something if the library has been extended/hacked.
 * Profile management configuration refactor.
 * MapParameters updated: 

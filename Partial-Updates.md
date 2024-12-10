@@ -42,7 +42,7 @@ In order to support Optionals, install `Detached.Mappers.HotChocolate` nuget pac
 ```csharp
 services.AddDbContext<MainDbContext>(cfg =>
 {
-   cfg.UseMapper(mapperOptions => {
+   cfg.UseMapping(mapperOptions => {
       
       mapperOptions.Default(profileOptions => {
          profileOptions.WithHotChocolate();
